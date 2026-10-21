@@ -1,0 +1,232 @@
+<!-- DERIVED SIDECAR. Not authoritative; the .docx is.
+     source: The Seven Books/The Work/Old Data For Reference/Current Standing Documents V_2/PrimeFrameworkEpistemologyCurrent.docx
+     route:  zip
+     regenerate: python3 tools/extract_sidecars.py -->
+
+<!-- part: word/comments.xml -->
+
+<!-- part: word/document.xml -->
+THE PRIME FRAMEWORK
+Epistemological Document — Current Knowledge
+Every derivation re-executed cold from first principles. Claims → Axioms → Bridges → Derivations → Verification Records → Gaps → Open Items → Proof Appendix. Demon-free: no term derives from or presupposes mass–energy equivalence; all results are dimensionless invariants over ℤ[φ].
+
+Contents
+TOC \h \o &quot;1-2&quot;
+
+0. Grounding Definitions (ratified)
+Def 1 (registration resolution). Registration by a≠0 is left-action L_a on the ℍ-fiber; the axiom is L_a injective ∀a≠0. Bijectivity follows (rank–nullity + A4-finiteness); isometry is proven separately (P3b), not assumed.
+Def 2 (independence). The two within e_A,e_B are additive elements of one inner-product space; independence ≡ ⟨e_A,e_B⟩=0 (single-space orthogonality), NOT tensor factorization.
+Def 3 (inner product primitive). ⟨a,b⟩ := Re(āb) on the ℍ-fiber, derived from the quaternion product. The nine-shell overlap spectrum (R7) is a consequence, not an assumption. Finite-dimensional; “Hilbert-parallel” means exactly this finite inner-product structure, never an imported Hilbert space.
+Contamination guard: none of Def 1–3 references mass, energy, metric signature, Born rule, or eigenvalue-as-observable.
+
+Part A — Claims (current status)
+Id
+Claim
+Status
+C1
+Carrier forced to 2I / 600-cell.
+FORCED / VERIFIED
+C2
+Observer algebra forced to ℍ (two convergent routes).
+DISCHARGED
+C3
+Two independent within-contributions combine with A=√2, giving the single-space quadrature Q=1/3+A²/6=2/3. (NOT Koide; that is the mass-space image.)
+DISCHARGED
+C4
+Squared Dirac carries uniform native curvature κ=ε²/4.
+CONDITIONAL, gated G1 (NOT re-derived from scratch)
+C5
+A single generator — the tick — governs the observer layer; rank 475/480 (per-cell dispersal), non-unital, monotone entropy gradient, 5-dim conserved chirality current.
+VERIFIED
+C6
+sign of the charged-lepton phase is a free ℤ₂-torsor trivialized by the tick.
+FORCED (mod G4)
+C7
+The tick&apos;s chirality leak γ SELECTS the 3 isotypic block over 3′ (direction forced, robust). It does NOT annihilate 3′ and does NOT resolve generations; resolution is the temporal C₃.
+VERIFIED (selection); resolution OPEN (G2)
+C8
+The 120 vertices partition into 4 disjoint H30 circuits (order-30 ring⊗servicing element).
+FORCED / VERIFIED (new)
+Part B — Axioms
+Axiom
+Statement
+A1
+Everything derived by cold execution; nothing imported, in particular nothing presupposing mass–energy equivalence.
+A2a
+Information transfers only along the minimal generating shell (nearest-neighbour φ/2).
+A2b
+One tick = one adjacency transfer, indivisible as propagation.
+A2c
+Within a tick: apply ≼ agree ≺ arbitrate ≺ transport.
+A3
+Two independent within-observers; one external arbiter (global view, chirality, tie-break); servicing C₃.
+A4
+Self-similar, no privileged absolute scale; observer algebra finite-dimensional; ascent = ×φ.
+A5
+No three registrations colinear; configuration non-degenerate.
+L2
+The two within are independent (single-space orthogonality).
+L3
+Injective registration + finite-dim ⇒ division algebra ⇒ ℍ.
+Part C — Bridges
+Bridge
+Statement
+Status
+L1
+D² = Δ + κ.
+DISCHARGED conditional on coherent orientation; κ value gated G1
+L2
+Independence ⇒ orthogonality ⇒ A=√2.
+DISCHARGED (continuity-free)
+L2′
+“Independent” = single-space orthogonality, not tensor factorization.
+Forced (coaxial additivity, P6.4)
+L3
+Injective registration + finite-dim ⇒ division algebra ⇒ ℍ.
+DISCHARGED
+L3′
+Registration is left-multiplication (Gram-preserving, continuity-free).
+DISCHARGED
+
+Part D — Derivations (results; proofs in Appendix)
+Id
+Result
+Status
+D1
+A4+A5 force the 600-cell; vertices = 2I. (P1)
+FORCED / VERIFIED
+D2
+L3+L3′ force 𝒜=ℍ. (P3)
+DISCHARGED
+D3
+L2 forces A=√2, hence Q=2/3. (P2)
+DISCHARGED
+D4
+ε = 2π−5·arccos(1/3) = 7.3561°; 5 tets/edge, 2/face exact. (P5)
+VERIFIED exact
+D5
+Relational connection flat; frustrated κ=ε²/4 CONDITIONAL. (P4)
+P4.1 proven; κ gated G1
+D6
+Tick T=(I−P_χ)(w·1+U_sum) latched dispersal; rank 475; non-unital (arrow-bearing). (P6)
+VERIFIED
+D7
+Iterated tick drives von Neumann entropy monotone (non-conserved gradient). (P7)
+VERIFIED
+D8
+coker(T)=P_χ (dim 5), pure-imaginary [0,⅓,⅓,⅓], circulating (ker≠coker). (P9)
+VERIFIED (site-uniformity pending phase)
+D9
+sign(δ) = free ℤ₂-torsor; D₅ stabilizer, 5 ring-reversing flips. (P10)
+FORCED (mod G4)
+D10
+γ=(I−P_χ)UP_χ SELECTS 3 over 3′; 3′ not annihilated; grading imperfect. (P11)
+VERIFIED (selection)
+D11
+|δ|=12°+ε/10=12.7356° (mass-facing, bracketed). (P12)
+CARRIED
+D12
+C=g₅·v·g₆ (order 30) partitions 120 into 4 free orbits of 30. (P13)
+FORCED / VERIFIED (new)
+Part E — Verification Records (computational; distinct from analytic proof)
+Each record is a machine computation on the raw icosian coordinates. These are VERIFIED facts, not analytic proofs; they are labeled as such per the framework&apos;s discipline.
+Ref
+Computation
+Result
+V1 (P1)
+120 unit quaternions
+group-closed; unit norm; free antipode; 9-shell overlap {±1,±φ/2,±½,±1/2φ,0}
+V2 (P3)
+L_q in ℍ vs split-quaternions
+ℍ: L_q orthogonal, det&gt;0 (injective); split: det L_(1+j)=0, (1+j)(1−j)=0 (zero-divisor)
+V3 (P2)
+C₃ identities; carrier orthogonality
+Σcos=0, Σcos²=3/2; Q=2/3; c=0 shell=30; Re(īj)=0
+V4 (P5)
+incidence on vertex set
+720 edges, 600 cells, 1200 faces; 5 tets/edge, 2/face; ε=7.3561°
+V5 (P4)
+relational triangle holonomy
+= 1 (flat); frustrated κ not re-derived (G1)
+V6 (P6/P9)
+tick T = (I−P_χ)U, P_χ = 5 ring-harmonics
+rank(T)=475, kernel=5; character [0,⅓,⅓,⅓]; charge conserved; [P_χ,U]≠0
+V7 (P10)
+stabilizer of 5-fold axis
+D₅ (order 10): 5 C₅ + 5 ring-reversing order-2 flips; −1∈2I
+V8 (P11)
+γ on true 3/3′ (dim 75/45)
+‖G|₃‖=0.358, ‖G|₃′‖=0.059, ratio 6.05, cross 0.061; robust selection of 3 across transports
+V9 (P13)
+order-30 C on 120 vertices
+C³⁰=id, free, 4 orbits of 30
+V10 (P12)
+native angle beat
+gcd(72,60)=12; ε/10=0.7356; |δ|=12.7356°
+
+Part F — Gaps
+Gap
+Statement
+Nature
+G1
+Exact frustrated spin-connection unconstructed; κ=ε²/4 not re-derived from scratch (source&apos;s 96% rests on ε/5 placeholder). Also gates the VII.3 global→cell coupling.
+Computational
+G2
+γ (spatial) selects the 3 block but does not resolve it; resolution located as the TEMPORAL C₃ (of H6=C₂×C₃, C₆⊄I), which needs an explicit operator (not a 2I element). Count 3 rests on A3.
+Structural; located as temporal
+G3
+The imaginary-sector vector-3 representation rests on one construction.
+Verification robustness
+G4
+D9 sign-forcing assumes A1–A5 exhaust the orientation-carrying primitives.
+Foundational bet
+G5
+A2c apply≼agree exclusion is type-theoretic (projector cannot precede its argument).
+Level-of-description
+G6
+P9 site-density uniformity (source: 0) not reproduced (0.41); needs arbiter-referenced coherent ring-phase (the forced coherent choice). Does not affect dim 5, character, conservation, or rank(T)=475.
+Phase-convention refinement
+Part G — Open Items
+O1 close G1 (exact spin-connection → exact κ → decisive global→cell coupling test). O2 define the temporal C₃ operator and test clean resolution of the selected 3-block (G2). O3 second route to the vector-3 representation (G3). O4 formalize entropy–time–density as one gradient field. O5 mass boundary (0.3% residual, 1/π) — off-limits to observer-layer inference. O6 the 11-as-first-prime-beyond-{2,3,5} (from the 33=3×11 cross-scale invariant). O7 arbiter-referenced ring-phase → site-uniform chirality current (G6).
+
+Appendix — Proofs (re-derived cold)
+P1 — Carrier (FORCED)
+A4+A5 ⇒ finite, vertex-transitive, non-degenerate, symmetry-closed configuration. A5 ⇒ non-crystallographic symmetry ⇒ H4 (unique irreducible dim-4 non-crystallographic Coxeter group). H4 polytopes = {120-cell, 600-cell}; requiring the vertex set to carry a group law (for L3′) selects the 600-cell, whose 120 vertices form 2I under quaternion multiplication. VERIFIED (V1).
+P3b — Registration = left-multiplication (DISCHARGED)
+Binary (A2c) + associative (A3). Registration preserves Re(āb), hence the overlap structure; on the rank-4 spanning vertex set a Gram-preserving map is a unique linear isometry (no continuity). Hamel-pathologies excluded (they alter cross-shell overlaps). The unital associative isometric product is unit-quaternion left-multiplication.
+P3 — Algebra ℍ (DISCHARGED)
+Def 1 ⇒ no zero-divisors (L_a injective). A4 finite + injective linear endomorphism ⇒ bijective (rank–nullity) ⇒ division algebra. A3 ⇒ associative. Frobenius ⇒ {ℝ,ℂ,ℍ}; ℝ,ℂ excluded (too few orthogonal imaginary directions for two within, Def 2) ⇒ ℍ. Non-vacuity: split-quaternions (same dim, associative) have zero-divisors (V2).
+P2 — A=√2 ⇒ Q=2/3 (DISCHARGED)
+A²=⟨e_A+e_B,e_A+e_B⟩=2+2⟨e_A,e_B⟩ (Def 3), so A=√2 ⇔ orthogonality (Def 2). Coaxial additivity (P6.4, prerequisite) puts both within in one space; tensor reading rejected (inverts correlation sign). C₃ arrangement: Σcos=0, Σcos²=3/2 ⇒ Q=1/3+A²/6; A=√2 ⇒ 2/3. Realized: c=0 shell=30, Re(īj)=0 (V3). Not Koide — single-space quadrature.
+P5 — Deficit ε (VERIFIED exact)
+600-cell tiles S³ by 600 regular tetrahedra; 5 meet per edge (V4). 5·arccos(1/3)&lt;2π by ε=2π−5·arccos(1/3)=7.3561°. Pure dihedral count; a genuine SO(3) rotation-holonomy; edge-concentrated (faces carry 0). Demon-free.
+P4 — Curvature (CONDITIONAL, gated G1)
+P4.1 relational connection telescopes to 1 (flat), κ=0 (V5) — proven. P4.2–4 the frustrated connection with coherent orientation gives uniform κ; value ε²/4 was NOT re-derived from scratch (the coherent-vs-independent uniformity requires plaquette holonomy with an assigned spin-connection = the unconstructed G1 object). Recorded conditional. κ is a holonomy angle-squared, not Riemannian R/4, not an eigenvalue.
+P6 — Tick (VERIFIED, latched dispersal)
+T=(I−P_χ)(w·1+U_sum), w∈(0,1]. The transport is latch (self-loop w·1, node-latching) + hop (edge-sum U_sum); the self-loop makes it simultaneously full-rank and non-unital (pure permutation = partial isometry, no arrow; pure edge-sum = rank-deficient). Composed with dispersal (I−P_χ): rank 475, sv∈[1,13], cokernel = P_χ. P6.4 coaxial additivity (prerequisite for P2.2) proven. Verified w=1 (V6).
+P7 — Entropy gradient (VERIFIED)
+ρ₀=I/480; ρ_{n+1}=Tρ_nT†/tr(·). S monotone decreasing over ticks; non-conserved gradient generated by the non-unital directed part of T. Independent of L3 (routed through injectivity, not entropy).
+P9 — Chirality current (VERIFIED, cokernel)
+The current is coker(T) = P_χ (the unregisterable OUTPUT mode), NOT ker(T). Verified coker(T)=P_χ (cosines all 1). Deleted direction V_i k V_i⁻¹ takes 30 distinct values = c=0 shell; the co-rotated mode resolves into 5 ℤ/5 ring-harmonics (30=5×6) — dim=5=|ring|. Character [0,⅓,⅓,⅓]. Circulation: ker(T)=U⁻¹(P_χ)≠coker(T)=P_χ since [P_χ,U]=1.64≠0; charge returns at ring period 5. Deck sign labels the 5 with sign(δ) (P10). Site-uniformity pending arbiter-referenced phase (G6).
+P10 — Sign torsor (FORCED mod G4)
+sign(δ) is C₂-odd; the centrally-symmetric carrier is C₂-even, so no static functional sets it. Only A2/A3 carry an arrow (A4,A5 C₂-even; A1 forbids symmetrizing) — the tick is the sole native orientation-carrier (G4). Stabilizer of the 5-fold axis = D₅: 5 ring-reversing order-2 flips give a FREE ℤ₂-torsor; the tick supplies the basepoint (V7). Within-order/ring-traversal/pole-swap are the same 5 flips — one bit.
+P11 — Generation grading (VERIFIED selection)
+True isotypic P₃/P₃′ (dim 75/45) via character projection over the 60 rotations. γ=(I−P_χ)UP_χ with left-mult (non-conjugation, non-I-equivariant) transport. On the real carrier γ SELECTS 3 over 3′ for every transport (per-dim ratio 3.6 at ring transport; V8) — direction forced. 3′ NOT annihilated; cross≠0: a one-sided selector, not P₃−P₃′. The P11.2 exact-annihilation claim is WITHDRAWN (not reproduced). Resolution into 3 generations is the temporal C₃ (G2); count rests on A3.
+P13 — 4×H30 orbits (FORCED, new)
+Left(order-5)⊗right(order-6) actions commute ⇒ C=g₅·v·g₆ has order lcm(5,6)=30. C acts freely on 120 vertices ⇒ 4 disjoint orbits of 30 (V9). The four global H30 circuits = ring×servicing at carrier scale.
+P12 — |δ| (CARRIED, quarantined)
+Base 12°=gcd(72°,60°)=2π/30 (ring-5 × servicing-6 beat, lcm→360°=30 steps); correction ε/10=0.7356° (deficit over ten ring nodes); |δ|=12.7356° (V10). Pure angle-arithmetic, demon-free; the 0.3% mass-spectrum agreement is BRACKETED (O5), never used natively.
+
+End. Parts A–G and the Appendix are demon-free; |δ| (P12) is the sole mass-facing quantity and is bracketed. No value was normalized or transformed.
+
+<!-- part: word/endnotes.xml -->
+
+<!-- part: word/fontTable.xml -->
+
+<!-- part: word/footnotes.xml -->
+
+<!-- part: word/numbering.xml -->
+
+<!-- part: word/settings.xml -->
+
+<!-- part: word/styles.xml -->

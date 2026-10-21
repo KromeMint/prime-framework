@@ -1,0 +1,415 @@
+<!-- DERIVED SIDECAR. Not authoritative; the .docx is.
+     source: The Seven Books/The Work/Old Data For Reference/CurrentNewTheoryV_6(Final)/C-PrimeFramework_ProofLadder.docx
+     route:  zip
+     regenerate: python3 tools/extract_sidecars.py -->
+
+<!-- part: word/comments.xml -->
+
+<!-- part: word/document.xml -->
+THE PRIME FRAMEWORK
+Proof Ladder — Native Derivations, Verification, and Dependency Order
+Every result below is derived cold from the five structural axioms and the carrier 2I. No quantity is founded on mass–energy equivalence. Each rung states its premises, gives the derivation in full, records an independent computational verification with the regenerated values, and carries exactly one warrant grade. Rungs are ordered so that each consumes only results proven above it.
+
+0.  Reading order, grades, and the mass–energy denial
+This document is the deductive spine of the corpus. The Forward orients; the Epistemology summarises each proof and points here; the Field Equations and Notation consume these results; the Reproduction Reference linearises them into a rebuild. Nothing here is asserted without a derivation, and nothing is derived from a quantity that presupposes E=mc², a stress–energy-sourced metric, an eigenvalue promoted to a mass, or an imported Hilbert construct. Coincidences with familiar constructs (an inner product resembling a Hilbert product, a relative entropy resembling an H-theorem) are derived from the carrier; the familiar name records the coincidence and never licenses an injection.
+0.1  The three warrants
+Grade
+Inference
+Standard of proof
+Defeater
+THEOREM
+deductive (axioms + carrier)
+exact symbolic identity or finite/exhaustive check over 2I
+a counter-derivation or an error in the finite check
+CONDITIONAL
+deductive given arccos(1/3)
+deductive, premise flagged at every use
+showing the premise is neither forced nor admissible
+CONSISTENCY
+abductive (native form ↔ measured ratio)
+numerical agreement in a stated band
+a better native form, a widened band, or failure of universality
+Additional labels: COMPARISON (a native object placed beside a Standard-Model object, not derived as it), ASSERTED (a step stated but not derived to proof standard), CONJECTURE (a physical identification by resemblance, no limit exhibited), DEFINITION (a defining relation, not an independent prediction), and OPEN (a stated gap). Grades are never interchanged. Per referee ground rule 1, an overclaimed grade is treated as a defect; several physical identifications below are graded ASSERTED / CONJECTURE / COMPARISON rather than THEOREM.
+0.2  The single conditional premise
+Exactly one non-axiom premise is used in the THEOREM/CONDITIONAL layers: arccos(1/3), the regular-tetrahedral dihedral, i.e. the choice to realise 2I as a piecewise-flat (Regge) tiling of S³. It is native given that the cells are flat regular simplices (forced by the single golden overlap φ/2) and d=3=dim(S³). After the teleparallel repair (Part VI) gravity is no longer downstream of this premise, and after the √6/11 upgrade (Part VII) those constants have arccos-free derivations; arccos(1/3) survives in exactly one place — the ½·arccos(1/3) term of the generation phase δ (Part XV). NOTE (referee ground rule 1): several physical identifications elsewhere in this ladder are graded ASSERTED / CONJECTURE / COMPARISON rather than THEOREM; the conditional-premise count refers only to arccos(1/3), which is separate from those honestly-downgraded steps and from the consistency layer.
+
+I.  Axioms (A1–A5) and Bridges (L1–L3′)
+The axioms are the granular working set. Each is stated with the structure it forces; the bridges are the small lemmas that carry the axioms into the first derivations. These are the only inputs; everything in Parts II–XV is deductive from here plus the carrier.
+A1 — Cold derivation / mass–energy denial
+Statement.  The framework is derived by cold execution from first principles. No quantity is imported from established physics; in particular, nothing that presupposes mass–energy equivalence (E=mc², dispersion relations, or &apos;an operator eigenvalue is a physical mass&apos;) may enter as an input.
+Forces.  The demon-free discipline as a hard constraint. Every native quantity must be a rank, kernel dimension, multiplicity, group order, character or holonomy angle, entropy, or element of ℚ(√5,√6). This axiom is what the contamination audits enforce.
+GRADE: AXIOM
+A2 — Single-step adjacency (three clauses)
+A2a.  Information transfers only along the minimal generating shell: nearest-neighbour overlap φ/2. Propagation is local on the lattice.
+A2b.  One tick equals one adjacency transfer, indivisible as propagation. (This clause is the defeater used in the forced-chirality proof, R21.)
+A2c.  Within a tick the order is apply ≼ agree ≺ arbitrate ≺ transport.
+Forces.  The difference/step operator (the discrete derivative), hence — with A3 and the quaternion Clifford structure — the Dirac operator (R11). The locality turns density transfer into a logistic-front relaxation and fixes the 5-hop causal depth of the temporal field (R7).
+GRADE: AXIOM
+A3 — Trinary observer (two within, one without)
+Statement.  Each observation is carried by three roles: two within-observers (an applier and an agreer) and one external without-observer (arbiter). The two within are INDEPENDENT. The without holds the global view, handles edge cases and chirality, and breaks ties. The process is apply ‖ agree – arbitrate – transfer. The servicing symmetry is C₃.
+Forces.  The 3+1 split that recurs (colour vs singlet, force vs closure, generations). The INDEPENDENCE of the two within is load-bearing: it makes their contributions add in quadrature, forcing the amplitude A=√2 and hence Q=2/3 (R24). The arbiter&apos;s chirality role is the conserved Z₂ that survives to all scales (R23).
+GRADE: AXIOM
+A4 — Invariant scalability
+Statement.  The structure is self-similar at every scale; size, geometry, and information are conserved to self-similar invariance. There is no privileged absolute scale. The observer algebra is finite-dimensional; ascent = ×φ.
+Forces.  Kills the diminished/hyperbolic rivals in the uniqueness argument (R1). Forbids absolute dimensional predictions: the framework outputs only dimensionless ratios. Supplies the golden eigenline φ (and its Galois partner ψ=−1/φ) of the scaling operator M, which drives cross-scale re-injection and hence perpetuity (R8), and the Galois pairing that underlies the mass law (R26).
+GRADE: AXIOM
+A5 — Non-colinearity of observers
+Statement.  No three registrations are colinear; the observer configuration is genuinely non-degenerate in its embedding.
+Forces.  Kills the crystallographic (colinear-triple) polytopes in the uniqueness argument, leaving the non-crystallographic H4 / 600-cell as the forced structure (R1).
+GRADE: AXIOM
+Bridges L1–L3′
+The bridges are the minimal lemmas connecting axioms to the first derivations; each is discharged in the rung named.
+Bridge
+Statement
+Discharged in / status
+L1
+D² = Δ + torsion term (squared Dirac carries the connection data).
+R11–R12 (teleparallel reading; the connection is flat, geometry sits in torsion)
+L2
+Independence ⇒ single-space orthogonality ⇒ A=√2.
+R24 (continuity-free)
+L2′
+&apos;Independent&apos; means single-space orthogonality (⟨e_A,e_B⟩=0), NOT tensor factorization.
+R24 (coaxial additivity)
+L3
+Injective registration + finite-dimensional ⇒ division algebra ⇒ ℍ.
+R2 (Frobenius)
+L3′
+Registration is left-multiplication (Gram-preserving, continuity-free).
+R3
+
+II.  Carrier and observer
+R1 — Carrier = 2I (the 600-cell)
+Statement.  The carrier is 2I, the 120 vertices of the 600-cell; |2I| = 120. What is INPUT and what is DERIVED is stated explicitly below (referee Item 2).
+Premises.  A4 (self-similar, finite-dimensional, non-crystallographic scaling) and A5 (non-colinearity).
+Derivation.  (i) DIMENSION 4 — DERIVED. The carrier is a configuration of observer-states (INPUT), and the observer algebra is ℍ (R2, forced from A3 + Frobenius with no use of the carrier, so no circularity). The unit group of ℍ lives in ℝ⁴, so the carrier is 4-dimensional. d=4 is inherited from the observer, not posited by fiat. (ii) NON-CRYSTALLOGRAPHIC — DERIVED from A4, not A5. The referee is correct that non-colinearity (A5) does NOT exclude crystallographic point groups. The correct excluder is A4: a crystallographic group preserves a lattice L, i.e. a privileged absolute scale, which A4 forbids; equivalently, self-similarity under ×φ cannot preserve any lattice, since φ is irrational and φL ⊄ L for any lattice L. Hence no crystallographic (lattice-preserving) group is admissible. (iii) THEOREM sub-facts (verified): in dimension four the unique irreducible non-crystallographic finite Coxeter group is H4, whose polytopes are the 120-cell and 600-cell; and of these only the 600-cell vertices form a group under quaternion multiplication (they are 2I). Combining (i)–(iii): given the one INPUT (carrier = observer-state configuration), 2I is selected. A5 is retained only for its genuine role (removing degenerate/colinear configurations), not for the crystallographic exclusion.
+Verification.  Regenerated the 120 unit quaternions (24 Hurwitz units and 96 even-permutation icosians of (0,±1/φ,±1,±φ)/2). All 120 have unit norm; the set is closed under quaternion multiplication (full 120×120 check); the antipode map is free; the overlap spectrum has nine shells {±1,±φ/2,±1/2,±1/(2φ),0}. Conjugacy structure: 9 classes of sizes {1,1,12,12,12,12,20,20,30}. (Facts about 2I once 2I is adopted.)
+GRADE: THEOREM (d=4 via observer R2; non-crystallographic via A4; H4-uniqueness; group-law) · INPUT (carrier = observer-state configuration)
+R2 — Observer algebra is ℍ
+Statement.  The observer algebra is the real quaternions ℍ.
+Premises.  L3, Def 1 (registration by a≠0 is injective left-action), A3 (associative, two orthogonal within-directions), A4 (finite).
+Derivation.  Injectivity of registration means the left-action L_a has no kernel, so the algebra has no zero-divisors. A finite-dimensional (A4) injective linear endomorphism is bijective by rank–nullity, so the algebra is a division algebra. Associativity (A3) plus Frobenius&apos; theorem leaves {ℝ, ℂ, ℍ}. ℝ and ℂ carry too few orthogonal imaginary directions to host two independent within-observers (Def 2 needs at least two orthogonal imaginary axes), so the algebra is ℍ.
+Verification.  Non-vacuity check: split-quaternions have the same dimension and associativity but possess zero-divisors — det L_(1+j)=0 and (1+j)(1−j)=0 — so the division-algebra requirement is a genuine filter, not automatic. For ℍ, every L_q is orthogonal with positive determinant (injective).
+GRADE: THEOREM
+R3 — Registration is left-multiplication, L(g) ∈ SO(4)
+Statement.  Registration/transport is left-multiplication by a unit quaternion, L(g)q = gq, and L(g) ∈ SO(4).
+Premises.  R2, L3′, A2 (binary transfer), A3 (associative).
+Derivation.  Registration preserves the overlap Re(āb), hence the Gram structure. On the rank-4 spanning vertex set a Gram-preserving map is a unique linear isometry with no appeal to continuity (Hamel pathologies are excluded because they alter cross-shell overlaps). The unital associative isometric product acting on unit quaternions is left-multiplication. Since |gq| = |q|, L(g) preserves the Euclidean norm and is orientation-preserving, so L(g) ∈ SO(4). Right-multiplication reverses the product order and is used later as the dual (R14, R22).
+Verification.  For all 120 generators, the 4×4 real matrix L(g) satisfies L(g)ᵀL(g)=I with det=+1. Left-multiplication is a homomorphism, L(gh)=L(g)L(h) (verified on random pairs); right-multiplication is only an anti-homomorphism — this asymmetry is the seed of forced chirality (R22).
+GRADE: THEOREM
+R4 — Inner product ⟨a,b⟩ = Re(āb)
+Statement.  The unique left-invariant real bilinear form on the ℍ-fiber is ⟨a,b⟩ = Re(āb); it is Euclidean (+,+,+,+).
+Premises.  R2, R3, Def 3.
+Derivation.  Under the action of L(SO(4)) the only invariant symmetric bilinear form is Re(āb) up to scale; Re(āa)=|a|²&gt;0 fixes it as positive-definite Euclidean. The Born-like overlap |⟨a,b⟩|² is therefore derived cold from the carrier: it is the squared cosine of the quaternion angle, not an imported probability rule. The name &apos;Born&apos; records the coincidence (Notation); no mass–energy enters.
+Verification.  The nine-shell overlap spectrum {±1,±φ/2,±1/2,±1/(2φ),0} is exactly the set of values Re(āb) takes on 2I; Re(īj)=0 confirms orthogonality of distinct imaginary axes (used in R24).
+GRADE: THEOREM
+
+III.  Three fields, two operators, two arrows
+The word &apos;tick&apos; in earlier drafts carried three distinct physical roles. They are separated here. Three native fields describe the structure, two operators act on it, and two arrows orient it. Nothing in the numerical results changes; the definitions are tightened so each object has one role.
+R5 — The unital bistochastic channel ℰ (static aspect)
+Statement.  The static/equilibrium aspect is the channel ℰ(ρ) = Σ_g q(g) L(g) ρ L(g)†, with q the adjacency distribution (12 neighbours, weight 1/12). ℰ is completely positive, trace-preserving, AND unital — a bistochastic random-unitary channel.
+Premises.  R1, R3, R4; Kraus operators K_g = √q(g) L(g).
+Derivation.  Complete positivity follows from the Kraus (Stinespring) form. Because each L(g) is unitary and q is a probability distribution, Σ K_g† K_g = (Σ q(g)) I = I (trace-preserving) and Σ K_g K_g† = I (unital). Unital + trace-preserving = bistochastic. The fixed-point set is the commutant of L(2I); since adjacency generates all of 2I, the fixed set is spanned by the identity and the maximally-mixed (Haar) state is fixed. ℰ describes static states — the geometry and within-scale equilibrium — not the propagation.
+Verification.  All 120 L(g) are orthogonal, so both Kraus sums equal I exactly (unital + TP). The classical marginal (adjacency random walk on 120 vertices) has leading eigenvalue 1 and second eigenvalue exactly φ/2 with multiplicity 4.
+GRADE: THEOREM
+R6 — Relaxation arrow (strict Lyapunov)
+Statement.  On the classical marginal, the relative entropy S(p_t ‖ Haar) is a strict Lyapunov function (strictly decreasing while p ≠ Haar); the channel is non-invertible (det = 0); the contraction rate is φ/2 and the spectral gap is 1 − φ/2 = 1/(2φ²).
+Premises.  R5.
+Derivation.  Double-stochasticity gives the data-processing inequality: S(p ‖ Haar) is monotone non-increasing and strictly decreasing off the fixed space (a discrete H-theorem). det = 0 means no inverse dynamics exists — structural irreversibility. The second eigenvalue magnitude φ/2 sets the contraction rate; the gap 1 − φ/2 equals 1/(2φ²) by the golden identity φ² = φ + 1. This is the within-scale relaxation (2nd-law) arrow toward the Haar equilibrium; it does not by itself imply perpetuity — see R8. The arrow is dissipativity (Lyapunov + non-invertibility), NOT fixed-point-freeness: ℰ has a unique attractor (Haar).
+Verification.  Regenerated S: 4.79 → 0 strictly (4.79 = ln 120, the classical 120-state entropy); det = 0; |λ₂| = φ/2 (multiplicity 4); gap = 1/(2φ²) = 0.191.
+GRADE: THEOREM
+R7 — The propagative tick T and the temporal field (dynamic aspect)
+Statement.  The dynamic/causal aspect is a propagative tick that transfers registration one hop per tick (A2b), non-simultaneously across the lattice. Its causal depth equals the graph diameter, 5 hops; the temporal field is where this lag lives.
+Premises.  R1, R3, A2a/b (locality, one-hop-per-tick).
+Derivation.  Because a tick is a single adjacency transfer (A2b), a signal launched at a vertex reaches a neighbour after one tick and the whole lattice after (diameter) ticks. The 600-cell graph has diameter 5: from any vertex the distance shells are 1, 12, 32, 42, 32, 1, with the unique antipode at distance 5. Hence a registration front registered at the centre (480 = 120 vertices × 4-dim ℍ fiber, all at once) is only fully propagated to the far edge after 5 ticks, giving 475 registered at the edge during the interval — the rank-5 causal offset. The temporal field carries this lag; it is the operator whose (non-)simultaneity produces the arrow of propagation, distinct from the static channel ℰ.
+Verification.  BFS on the adjacency graph: eccentricity 5 from every vertex; diameter 5; distance-shell sizes {1,12,32,42,32,1} summing to 120; the antipode (Re = −1) is the unique distance-5 vertex. The 5-hop depth coincides with the 5-dimensional chirality current (R23) and the order-5 ring.
+GRADE: THEOREM
+R8 — Cross-scale beat and perpetuity
+Statement.  Left (order-5) and right (order-6) actions commute, so the combined action C: v ↦ g₅ · v · g₆ has order lcm(5,6) = 30 and partitions the 120 vertices into 4 disjoint orbits of 30. The φ-scaled inner copy begins its loop as the outer finishes; frustration therefore never reaches zero and the framework is perpetual.
+Premises.  R1, A4 (×φ self-similarity, Galois eigenlines φ and ψ = −1/φ), A2b.
+Derivation.  The outer ring is the order-5 circuit; the inner servicing is the order-6 circuit; their beat is the order-30 element C. Because left- and right-multiplication commute, C is a well-defined free action of order 30, giving 4 orbits of 30 (4 × 30 = 120). Under A4 the same structure recurs one scale down, scaled by φ (the primitive eigenline of the scaling operator M; ψ = −1/φ is its Galois partner, φψ = −1, φ + ψ = 1). Because the inner φ-scaled copy is offset by one hop from the outer (A2b, non-simultaneous), when the outer takes its final hop the inner takes its first: the geometric frustration ε = 2π − 5·arccos(1/3) = 7.356° (which never closes flat) is continuously re-injected across scales. This is the perpetual (generative) arrow — distinct from the within-scale relaxation of R6. It does not re-open the retracted &apos;no fixed point&apos; claim: ℰ still has the Haar attractor within a scale; perpetuity is cross-scale re-injection.
+Verification.  g₅ (order 5) and g₆ (order 6): the map v ↦ g₅·v·g₆ has permutation order exactly 30 and exactly 4 orbits of size 30; left and right actions commute (verified). Galois eigenlines: φ = 1.618, ψ = −0.618, φψ = −1, φ + ψ = 1; the two order-5 classes (72°, 144°) are Galois partners. The deficit ε = 7.356° is nonzero (never closes).
+GRADE: THEOREM
+R9 — The three native fields and their coupling
+Statement.  Three native fields describe the framework, and their coupling is the native Regge–Einstein equation (Part VI): (deficit − Λ) = G_nat · (density).
+The fields are:
+Frustration-deficit field (static). The per-edge angle frustration inherited from arccos(1/3) not closing; its vacuum value is the torsion Λ = 2π/3; nonzero everywhere (ε ≠ 0). Described by the unital/static aspect ℰ. Sourced by pure geometry.
+Information-density field (geometry-based). The registered-information density ρ̂_e = S(ρ_e ‖ Haar) − ⟨S⟩; carries the mass law (R26) and the outward shell-spreading. The structural arrow (scalar/φ relaxation outward) lives here.
+Temporal field (lag). The propagative tick with 5-hop causal depth (R7) and φ/2 relaxation rate; it carries the chirality current (R23). The temporal/tick arrow — where frustration goes — lives here; it is linear in tick-steps but a spiral attractor in the geometry.
+The two arrows.  (i) The temporal (tick) arrow: the direction into which frustration is transported; linear in information-travel, one hop per tick. (ii) The structural arrow: outward scalar relaxation as information spreads across more hops (shells 12→32→42→…) and along φ scalar ratios. The temporal arrow, though linear in steps, traces a closed helix (spiral) on S³.
+Verification.  The order-30 temporal orbit winds (3, −3) turns on the two Hopf planes of S³ — a closed helix/torus-knot (spiral) of period 30. The structural spreading is the verified shell sequence {12,32,42,32,1}. The coupling equation is proven in R15.
+GRADE: THEOREM
+
+IV.  Generation and flavour
+R10 — Generation grading T₃; count 3 (given A3); flavour ≡ generation
+Statement.  Generation is the outer ℤ/3 grading — left-multiplication by an order-3 element g₃ on ℂ[2I] — realised by the idempotent T₃ (a C₃-convolution projection) with spectrum {0,1} and rank 40 = 120/3. Given that the generation grading is the order-3 axis, the count is exactly 3 (3¹ ∥ 120 blocks C₉). The flavour axis coincides with this grading (flavour ≡ generation), and it commutes with colour (the inner conjugation ℤ/3). CAVEAT (referee G8): nothing in the carrier forces the order-3 grading over 2I’s order-2 or order-5 gradings; the choice of the order-3 axis is supplied by A3 (three roles / servicing C₃), an axiom input, not a carrier theorem. Hence “count = 3” is asserted given A3.
+Premises.  R1, A3 (servicing C₃).
+Derivation.  Left-multiplication by an order-3 element has no fixed points (g₃x = x ⇒ g₃ = 1, false), so it acts as 40 disjoint 3-cycles on the 120 vertices; its characteristic polynomial is (λ³ − 1)⁴⁰, giving three eigenspaces of dimension 40 = 120/3 = ζ⁰/ζ¹/ζ² blocks. The generation projector T₃ onto one block is idempotent of rank 40. The count cannot enlarge to C₉ because 9 ∤ 120 (3¹ ∥ 120): this is a divisibility fact, not a fit. The outer (left-multiplication) grading is dynamical — it is the tick/temporal direction — as opposed to the inner (conjugation) grading, which is spatial and is colour (R18). Left-multiplication by g₃ and conjugation by g₃ commute (conj_g = L_g R_{g⁻¹}, and [L_g, L_g] = 0), so generation and colour are independent commuting ℤ/3 axes with 9 joint labels. This supplies the previously-missing &apos;temporal C₃&apos; operator: it is simply left-multiplication by a genuine order-3 element of 2I, so generation is resolved, not merely selected.
+Verification.  Left-multiplication by g₃: eigenspace dimensions 40/40/40. Inner conjugation by g₃ (colour): eigenspace dimensions 44/38/38. The two commute exactly, [L_outer, C_inner] = 0, and yield 9 distinct joint eigenvalues. Count is 3 given the order-3 axis (3 ∣ 120, 9 ∤ 120); the order-3 axis itself is not carrier-forced (A3 supplies it).
+GRADE: THEOREM (40/40/40; 3¹∥120; flavour≡generation; commutes with colour) · ASSERTED given A3 (selection of the order-3 axis, hence count 3)
+
+V.  Clifford / Dirac and the two torsion sectors
+R11 — Clifford γ and transport q (two distinct operators)
+Statement.  Two distinct native operators arise from the carrier. The Clifford (Dirac) map is γ_{vw} = L(unit Im(w·v̄)), satisfying γ² = −I and {γ_i, γ_j} = −2⟨u_i,u_j⟩ I. Separately, the parallel transport is the full quaternion q(v,w) = w·v̄ / |w·v̄|, used for the torsion developments (R12). γ defines the Dirac algebra; q defines transport. Tangent (Clifford) rank is 3.
+Premises.  R1, R4.
+Derivation.  For an edge, Re(w·v̄) = φ/2 ≠ 0, so the full quaternion w·v̄ is not pure-imaginary and L(w·v̄)² ≠ −I. The Clifford relation γ² = −I holds only for the imaginary-part map γ = L(unit Im(w·v̄)); the anticommutator identity is the polarisation of u² = −|u|². The transport q is the full (right-relative) quaternion and is what enters the holonomy/torsion computations. Earlier drafts conflated the two and also recorded a left-relative form conj(v)w; both are corrected here — γ is the Im-part map, q is the full right-relative map.
+Verification.  γ² = −1 exactly (Im-part map); the full q has Re = φ/2 so L(q)² ≠ −I, confirming the two operators are genuinely different. Anticommutator matches −2⟨u_i,u_j⟩ I.
+GRADE: THEOREM
+R12 — Transport is flat; the native curvature object (edge-transport commutator); developments 2π/5, 2π/3
+Statement.  THEOREM part: the transport q is a flat connection — its proper path-ordered holonomy telescopes to the identity around every loop. The native object the framework uses is NOT this (trivial) holonomy but the group COMMUTATOR of consecutive edge-transports, computed as the index-ordered product P = ∏_i q(v_i,v_{i+1}); this is a well-defined 2I-invariant (its real part is constant over all triangles / all edge-links). Its SO(3) rotation angle is 2π/5 on a triangle and 2π/3 on an edge-link. CONJECTURE part: identifying this native curvature object with physical torsion / a teleparallel theory of gravity is a resemblance, not established here (no continuum/Newtonian/TEGR limit; referee G9).
+Premises.  R11 (canonical q), R3.
+Derivation.  FULL SPECIFICATION (referee Item 1 — no step left to guess). (1) Transport: q(v,w) = w·v̄ / |w·v̄|, a unit quaternion (right-relative; v̄ = quaternion conjugate). Factors multiply on the left in reading order (leftmost = first index). (2) Two orderings on a loop v₀…v_{n−1}: the PROPER holonomy composes in path order rightmost-first, H = q(v_{n−1},v₀)···q(v₁,v₂)q(v₀,v₁); the NATIVE object is the INDEX-ordered product P = q(v₀,v₁)q(v₁,v₂)···q(v_{n−1},v₀). (3) Because q(v,w)=w·v̄ = g_w g_v⁻¹ is a coboundary, H telescopes to 1 (flat) — e.g. on a triangle H = (v₀v̄₂)(v₂v̄₁)(v₁v̄₀) = v₀v̄₀ = 1. (4) P does NOT telescope; algebraically P equals the group commutator of consecutive edge-transports: with u₁ = q(v₁,v₂), u₂ = q(v₂,v₀), one has P = u₁⁻¹u₂⁻¹u₁u₂ = [u₁⁻¹,u₂⁻¹] (verified as an exact identity). So P is a genuine invariant — the discrete non-commutativity of edge-transports — not an artifact of index choice. (5) Angle extraction — the fold is FORCED, not chosen (referee follow-up). The development acts on the tangent 3-space Im ℍ by conjugation x ↦ P x P̄; let R be its 3×3 rotation matrix. The development angle is the canonical SO(3) rotation angle θ_dev = arccos((tr R − 1)/2), which lies in [0,180°] BY CONSTRUCTION (it is the geodesic distance from the identity in SO(3)); no fold is applied by hand. For the edge-link tr R = 0 ⇒ θ_dev = arccos(−½) = 120° = 2π/3; for the triangle tr R = 1+2cos72° = 1.618 ⇒ θ_dev = 72° = 2π/5. Equivalently θ_dev = min(2·arccos(Re P), 360°−2·arccos(Re P)). The raw double-cover value 2·arccos(Re P) = 240° on the link is NOT a competing rotation: R(240°,n) = R(120°,−n) is the SAME SO(3) element (same matrix, verified), while R(120°,n) is its inverse; a tangent vector ⊥ axis is displaced by exactly 120°. (Under the bare quaternion angle arccos(Re P) the triangle would read π/5; θ_dev is used because P acts as a tangent rotation.) κ and δ use θ_dev (120°, 72°): reading 240° literally would give a 4× wrong κ.
+Verification.  WORKED TRIANGLE (all intermediates). v₀=(1,0,0,0), v₁=(0.8090,0,0.5,0.3090), v₂=(0.8090,0,0.5,−0.3090) [three mutually-adjacent 2I vertices]. Edge transports: q(v₀,v₁)=(0.8090,0,0.5,0.3090); q(v₁,v₂)=(0.8090,−0.3090,0,−0.5); q(v₂,v₀)=(0.8090,0,−0.5,0.3090). Proper order q(v₂,v₀)q(v₁,v₂)q(v₀,v₁)=(1,0,0,0) ⇒ 0° (FLAT). Index product P=q(v₀,v₁)q(v₁,v₂)q(v₂,v₀)=(0.8090,−0.3090,0,0.5); Re P=+0.8090; 2·arccos(0.8090)=72.0°=2π/5. Commutator check [u₁⁻¹,u₂⁻¹]=(0.8090,−0.3090,0,0.5)=P ✓. ELEMENTWISE (full quaternion, referee follow-up): P=[u₁⁻¹,u₂⁻¹] verified independently to machine precision over ALL 30 triangles at a vertex (max|P−C|=3.1e−16) and ALL 3600 oriented triangles of the 600-cell (max|P−C|=3.6e−16), with the proper holonomy =1 throughout. TWO SEPARABLE FACTS: (a) the commutator FRAMING is a general algebraic identity (it also holds for random non-2I triples, since q=w·v̄ is always a coboundary), which certifies the object is unambiguously the edge-transport commutator, not an ordering artifact; (b) the 2I-SPECIFIC content is the CONSTANCY of the value — Re(P)=cos36° for all 3600 triangles (12 distinct axes at fixed angle) and Re(P)=−½ for all 720 edge-links — the 600-cell geometric invariant that yields 72° and 120° and feeds κ, G_nat, δ. EDGE-LINK (metric/gravity sector) verified to the same standard: all 720 edges have exactly 5 common neighbours forming a 5-cycle, and the index product satisfies the GENERALIZED-commutator identity P = (u₁⁻¹u₂⁻¹u₃⁻¹u₄⁻¹)(u₁u₂u₃u₄) elementwise to machine precision (max|P−G|=5.9e−16), with proper holonomy =1 and Re(P)=−½ exactly for all 720 (20 distinct axes). UNIFORM FORM: for an n-cycle, telescoping forces P = (∏_{k=1}^{n−1}u_k⁻¹)(∏_{k=1}^{n−1}u_k); n=3 gives the triangle commutator [u₁⁻¹,u₂⁻¹], n=5 the edge-link form. The invariant P lands in the named conjugacy classes (order-5/10 for the triangle/Dirac sector, order-3 for the edge-link/metric sector), consistent with R13/R20. WORKED EDGE-LINK. Edge (v_A,v_B) with v_A=(1,0,0,0); its 5 common neighbours cyclically ordered L₀…L₄ = (0.8090,0,0.5,−0.3090),(0.8090,0.5,0.3090,0),(0.8090,0.3090,0,0.5),(0.8090,−0.3090,0,0.5),(0.8090,−0.5,0.3090,0). Proper order telescopes to (1,0,0,0) ⇒ 0° (FLAT). Index product P=∏q(L_k,L_{k+1})=(−0.5,0.5,−0.5,−0.5); Re P=−0.5; raw 2·arccos(−0.5)=240°; folded 360°−240°=120°=2π/3. Invariance: Re P=+0.809 for ALL triangles and −0.5 for ALL 720 edge-links (exhaustive check). The flat Regge deficit ε=7.356° is a flat-ℝ³ angle-sum, not this object.
+GRADE: THEOREM (flatness; P = edge-transport commutator, an invariant; developments 72°=2π/5, 120°=2π/3 under the fully-specified convention) · CONJECTURE (torsion/teleparallel-gravity identification)
+R13 — Non-unification of the two sectors
+Statement.  The group sector (2π/5, C₅) and the metric sector (2π/3, C₃) never unify: ⟨g₅, g₃⟩ = 2I.
+Premises.  R12.
+Derivation.  An order-5 element and an order-3 element of 2I generate the whole group (the icosahedral rotation group A5 lifted to 2I is generated by a 5-fold and a 3-fold rotation). Two subgroups whose join is the entire group share only the centre and cannot be simultaneously diagonalised, so the two torsion sectors never commute and never combine into one. The ratio of the developments is 2π/5 : 2π/3 = 3 : 5 (equivalently the orders are 5 : 3).
+Verification.  ⟨g₅, g₃⟩ generates all 120 elements (closure check); the order-5/order-10 classes and the order-3 class together generate 2I. Ratio 3:5 confirmed from the angles 72° and 120°.
+GRADE: THEOREM
+
+VI.  Curvature quantum and native gravity
+R14 — Curvature quantum κ = (π/3)² (Milnor dual)
+Statement.  The curvature quantum is κ = (π/3)² = ¼·(2π/3)², the quarter-square of the metric torsion development. The factor ¼ is forced by the left/right dual (Milnor), not posited. κ/Λ = π/6.
+Premises.  R12 (metric development 2π/3), R3 (SO(4), left and right multiplication).
+Derivation.  Milnor&apos;s theorem for a bi-invariant metric on a Lie group gives the sectional curvature K(X,Y) = ¼|[X,Y]|². On the native quaternion algebra [i,j] = 2k, so ¼|[i,j]|² = ¼·4 = 1 = the unit round-S³ curvature. The coefficient ¼ = (½)² is the Levi-Civita symmetrisation ∇⁰ = ½(∇^L + ∇^R): the introduction of the dual (right) connection. Applying it to the forced metric development 2π/3 gives κ = ¼·(2π/3)² = (π/3)². Thus the half-holonomy square is not an unforced choice; the ½ is the left/right dual coefficient.
+Verification.  [i,j] = 2k natively; ¼|[i,j]|² = 1 = unit S³ curvature; κ = ¼·(2π/3)² = (π/3)² = 1.0966; κ/Λ = π/6. NOTE: the 2π/3 here is the trace-defined SO(3) development magnitude θ_dev (R12), NOT the raw double-cover 240°; using 4π/3 would give a 4× wrong κ. The number κ and the Milnor identity are exact; calling κ a gravitational “curvature quantum” inherits the conjectural gravity identification of R12/R15.
+GRADE: THEOREM (κ=(π/3)² and the Milnor ¼ as a number/identity) · CONJECTURE (its gravitational interpretation)
+R15 — Native Regge–Einstein equation (three-field coupling)
+Statement.  (curv_e − Λ) = G_nat · ρ̂_e, with Λ = 2π/3, G_nat := κ/gap = 2φ²π²/9, gap = 1/(2φ²), ρ̂_e = S(ρ_e ‖ Haar) − ⟨S⟩. HONEST STATUS (referee G9): G_nat := κ/gap is a DEFINITION (susceptibility := quantum/rate), so this equation is that definition rearranged. It is not an independent, non-tautological prediction; no such prediction is supplied here. It is retained as a defining relation, not a derived law.
+Premises.  R6 (gap), R9 (fields), R14 (κ), R12 (Λ).
+Derivation.  In vacuum the deficit field takes its uniform value Λ = 2π/3 (the per-edge forced torsion). A source is a mean-subtracted information density ρ̂_e. This density relaxes under the temporal field at the unique rate φ/2 (gap 1/(2φ²)), so linear-response susceptibility = quantum / rate = κ/gap = (π/3)² · 2φ² = 2φ²π²/9. Note φ² enters ONLY through the cascade gap; the curvature/torsion itself is rational (C₃). The equation is the native analogue of Einstein&apos;s: geometry (deficit) minus vacuum (Λ) equals coupling times matter/information (density).
+Verification.  G_nat = 2φ²π²/9 = 5.7420 (arithmetic of the definition). The “Schläfli check” Σ L dθ = 0 is TRIVIAL (referee G9): the development is constant/group-valued so dθ ≡ 0, giving 0 = 0 — it is NOT a nontrivial contracted-Bianchi identity and is not evidence for the equation. ‖ρ̂‖² is monotone (a genuine 2nd-law statement about the density field). Open (honestly): multi-source beyond linear response.
+GRADE: DEFINITION (G_nat := κ/gap; the equation is its rearrangement) · not an independent prediction
+
+VII.  √6 and prime 11 (native constants)
+R16 — √6 native (tetrahedral half-angle)
+Statement.  √6 = √2·√3 is native and UNCONDITIONAL (arccos-free), via two carrier coordinates.
+Premises.  R1 (the order-3 and order-4 classes of 2I). No arccos(1/3).
+Derivation (arccos-free, this is the warrant).  √3 = 2·|Im| of an order-3 element: an order-3 unit quaternion satisfies q³=1, forcing Re=−½, hence |Im|=√(1−¼)=√3/2, so 2|Im|=√3 — a coordinate of the order-3 class (R20), no arccos. √2 = |i − j|, the chord between two orthogonal order-4 elements of 2I (i=(0,1,0,0), j=(0,0,1,0) are both order-4, Re(īj)=0, |i−j|=√2) — again a carrier coordinate, independent of the amplitude A of R24. Therefore √6 = √2·√3, unconditional. The half-angle relation cos(arccos(1/3)/2)=√(2/3)=√6/3 is retained only as a secondary consistency form, not the warrant.
+Verification.  order-3 element: Re=−½, 2|Im|=√3=1.732051. i,j ∈ 2I, orthogonal, |i−j|=√2=1.414214. √2·√3=√6=2.449490. All arccos-free.
+GRADE: THEOREM (unconditional)
+R17 — Prime 11 native (Chebyshev resultant)
+Statement.  11 = |T₅(√(2/3))|·27 = |64 − 120 + 45|; and cos(ε/2) = −T₅(√(2/3)) = 11√6/27. The prime 11 is the 5-fold Chebyshev resultant of the 3-fold tetrahedral half-angle.
+Premises.  R16 (√6, unconditional); the native order-5 Chebyshev polynomial T₅. No arccos(1/3).
+Derivation.  T₅(x) = 16x⁵ − 20x³ + 5x. At x = √(2/3): 16(2/3)²√(2/3) − 20(2/3)√(2/3) + 5√(2/3) = (64/9 − 40/3 + 5)√(2/3) = ((64 − 120 + 45)/9)√(2/3) = (−11/9)√(2/3) = −11√6/27. Thus |T₅(√(2/3))| = 11/27·? — collecting, 11 = |64 − 120 + 45| is the resultant of the 5-fold Chebyshev map acting on the 3-fold angle. It is absent from the 2I character table precisely because it is a resultant, not a representation datum — native, not injected.
+Verification.  T₅(√(2/3)) = −11√6/27 (verified symbolically); 11 = |64 − 120 + 45|. Since √(2/3)=√6/3 needs only the unconditional √6 (R16), the integer 11 is unconditional. NOTE: its appearance inside cos(ε/2)=11√6/27 inherits conditionality through ε (the fermion phase), not through the integer 11.
+GRADE: THEOREM (unconditional integer 11)
+
+VIII.  Colour, flavour, and su(3)_c
+R18 — Colour and flavour as dual MUB gradings (no hue circle)
+Statement.  On the 3-observer register ℂ³ the distinguishing structure is the Weyl–Heisenberg pair: clock D = diag(1,ω,ω²) and shift P (cyclic), ω = e^{2πi/3}. Colour = D-grading; flavour = P-grading, its Fourier dual. The two are mutually unbiased and satisfy the Heisenberg cocycle DP = ωPD. This replaces the externally-chosen &apos;hue circle&apos;, which was only the D-axis.
+Premises.  R1; the ℤ/3 register ℂ³.
+Derivation.  P and D are the order-3 clock/shift operators; DP = ωPD is the finite-Heisenberg cocycle. The eigenbases of D and P are mutually unbiased: every overlap |⟨D-eigenvector | P-eigenvector⟩|² = 1/3, so a state cannot carry a sharp colour and a sharp flavour simultaneously — the non-commutation IS the colour/flavour complementarity. ℂ³ admits a maximal set of d+1 = 4 mutually-unbiased ℤ/3 labels {D, P, PD, PD²}; colour and flavour occupy two, leaving two further native complementary labels. The number field is ℚ(ω) ⊂ ℚ(√−3), native and contamination-free. &apos;Colour&apos; and &apos;flavour&apos; here denote distinguishability only, not physical hue or taste.
+Verification.  All nine overlaps |⟨D|P⟩|² = 1/3 (mutually unbiased); DP = ωPD exactly; the eight monomials PᵃDᵇ (a,b)≠(0,0) span traceless M₃ (rank 8).
+GRADE: THEOREM
+R19 — su(3)_c is native (Lie closure is 8)
+Statement.  The clock/shift generators Lie-generate su(3): the Lie-bracket closure of ⟨log P, log D⟩ has dimension 8. su(3)_c is native, via the shift/clock Fourier duality F·P·F† = D unified into su(3), with the Heisenberg 2π/3 cocycle as the curvature quantum. The earlier retraction (&apos;closure dim 6, su(3)_c comparison only&apos;) is reversed.
+Premises.  R18.
+Derivation.  P and D lie in SU(3) (det P = det D = 1); their traceless anti-Hermitian logarithms are elements of su(3). Repeatedly bracketing and taking real linear combinations, the closure is computed as the smallest bracket-closed real subspace containing log P and log D. Because both logs are traceless anti-Hermitian, the closure lies inside su(3); the computed dimension is 8, which forces closure = su(3). The proper warrant is the duality-then-unification mechanism (the same shape that repaired gravity, R14): the shift/clock Fourier duality F·P·F† = D, unified, is su(3); the Heisenberg cocycle PDP⁻¹D⁻¹ = ω (angle 2π/3) is its quantum. The vector-space span argument used previously (monomials span M₃) is a necessary but not sufficient test; the Lie-closure computation is decisive and gives 8.
+Verification.  Lie-closure dimension of ⟨log P, log D⟩ = 8 = dim su(3) (direct closure algorithm). F·P·F† = D with F the DFT₃ (F⁴ = I). Heisenberg cocycle angle 2π/3.
+Caveat (referee G10).  su(3) is simple, and almost any two non-commuting traceless anti-Hermitian 3×3 matrices generate it; the dimension-8 closure therefore certifies that the clock/shift pair generates su(3), but carries little information singling out PHYSICAL colour SU(3). Nothing here supplies a gauge coupling, confinement, or running tied to the carrier. Accordingly: the closure = su(3) is THEOREM; the identification of this su(3) with QCD colour is COMPARISON.
+GRADE: THEOREM (⟨log P, log D⟩ Lie-closes to su(3), dim 8) · COMPARISON (identification with QCD colour SU(3))
+R20 — Colour ≡ metric gravity (one order-3 object)
+Statement.  2I has exactly one order-3 conjugacy class (20 elements, real part −½). The metric-torsion development element and the colour generator g₃ lie in this single class — one native object with two roles, both quantised by 2π/3.
+Premises.  R1, R12, R18.
+Derivation.  The order-3 class of 2I is unique (there is a single conjugacy class of 20 elements of order 3). The metric torsion development (R12) is the order-3 (2π/3) sector, and the colour generator is an order-3 element; both inhabit the same class, so they are not merely equal in angle but the same native object. Colour and metric gravity are therefore two roles of the unique order-3 class; the order-5/10 classes carry the Dirac sector (2π/5); they do not unify (R13).
+Verification.  Conjugacy census: exactly one order-3 class (20 elements, Re = −½) and one order-6 class (20 elements, Re = +½) = {−g : g order-3}. The 2π/3 development and g₃ share this class.
+GRADE: THEOREM
+
+IX.  Chirality and the electroweak sector
+R21 — Forced left-handedness (geometric route: the 1+5+5+1 antiprism)
+Statement.  The vertex link is the icosahedron in its 1+5+5+1 architecture — a pole, two pentagonal rings, an antipole — with the two rings gyro-stacked (antiprism), twisted by 36° — a genuine chiral (handed) geometry (THEOREM). A heuristic argument (ASSERTED, referee G7) suggests retrograde traversal would count as four hops in one tick, violating A2b; but the four-hop count is defined using the same 72°=1-hop convention it then uses to manufacture the violation, so it does not force the conclusion. The geometric handedness of the antiprism is real; that it FORCES physical left-handed parity violation is NOT established here.
+Premises.  R1, A2b (one tick = one hop), A2c/A3 (centre-first ordering, arbiter chirality).
+Derivation.  The icosahedral vertex figure of the 600-cell decomposes about any axis as 1 (pole) + 5 (upper pentagon) + 5 (lower pentagon) + 1 (antipole). The two pentagons are offset by 36° = half of 72°: an antiprism (gyro) stacking, which has an intrinsic handedness a prism lacks. The centre registers first (A2c), orienting every within- and without-observer bottom-toward-centre; forward passage advances one pentagon step, 72° = 2π/5, per tick (range 0–72°). If an inner observer — which passes information ring-to-ring and cell-to-cell together with its angle — were to retrograde, it would advance 360° − 72° = 288° per step, four hops&apos; worth of angle; combined with the frustration dispersed on the ring (ε = 7.356°) this is 295.356° traversed in one tick. The circularity (referee G7): the hop count is defined by the 72°=1-hop convention, so 288°=4-hops is true by that definition and cannot then be used to derive a violation. The antiprism’s handedness is a THEOREM; the inference to forced maximal parity violation is ASSERTED, not proven, and the phrase native-theorem / maximal-parity-violation-is-forced is withdrawn for this route.
+Verification.  Vertex-link latitude pattern exactly [1,5,5,1] (rings at ±1/√5); antiprism twist between the pentagons exactly 36°; forward step 72°, retrograde 288°, retrograde + ε = 295.356°. The 288°=4×72° hop-count is convention-defined (see caveat), so the A2b violation is not an independent derivation.
+GRADE: THEOREM (1+5+5+1 architecture; 36° antiprism twist = chiral geometry) · ASSERTED (retrograde ⇒ A2b violation ⇒ forced parity)
+R22 — Forced left-handedness (algebraic route) and su(2)_L rep
+Statement.  Left-multiplication is a homomorphism; right-multiplication is only an anti-homomorphism (THEOREM). su(2)_L is left-multiplication on ℍ ≅ ℂ² (the fundamental doublet, Casimir j=½), not the adjoint on Imℍ (a triplet, j=1) (THEOREM). su(2)_L × su(2)_R = SO(4) is the native dual pair (THEOREM). CAVEAT (referee G7): that L is a homomorphism and R an anti-homomorphism is true for EVERY non-abelian group and does not by itself select physical LEFT-handedness (naming left vs right is a labelling); so the identification of this asymmetry with observed weak parity violation is COMPARISON, not a forcing.
+Premises.  R2, R3.
+Derivation.  A representation of the observer must satisfy T(gh) = T(g)T(h). Left-multiplication does: L(gh) = L(g)L(h). Right-multiplication does not — R(gh) = R(h)R(g), an anti-homomorphism — so it cannot be the dynamical transport. Only su(2)_L couples in the tick channel; its dual su(2)_R is the right-half used in the Levi-Civita average (R14). Casimir check: su(2) on Imℍ (ℝ³) has j = 1 (triplet, no doublets), whereas su(2)_L on ℍ ≅ ℂ² has j = ½ (doublet). Hence the weak representation is the left-fundamental doublet; the adjoint on Imℍ is the L/R-diagonal vector SO(3) carrying the order-3 colour/gravity class (R20), not weak isospin. The commutation with colour survives on ℂ³ ⊗ ℂ² (R18).
+Verification.  L(gh) = L(g)L(h) holds; R(gh) = R(g)R(h) fails while R(gh) = R(h)R(g) holds (random-element check). Casimir j(j+1): Imℍ gives 2 (j=1), ℍ≅ℂ² gives 3/4 (j=½). su(2)_L and su(2)_R commute ([L,R] = 0).
+GRADE: THEOREM (homomorphism/anti asymmetry; doublet rep; SO(4) dual pair) · COMPARISON (identification with physical weak parity violation)
+R23 — Chirality current and the sign(δ) torsor
+Statement.  The chirality current is the 5-dimensional structure carried by the temporal field on the order-5 / D₅ ring (the same 5 that is the causal depth of R7). The sign of the fermion phase δ is a free ℤ₂-torsor, trivialised (given a basepoint) by the temporal arrow; the stabiliser of the 5-fold axis is D₅, whose five ring-reversing order-2 flips are the one bit of orientation.
+Premises.  R7 (temporal field, 5-hop depth), R21/R22 (forced handedness), A3 (arbiter chirality).
+Derivation.  The order-5 ring (the equatorial pentagon of R21) carries a 5-dimensional register of ring-harmonics; this is the chirality current, grounded on the D₅ stabiliser of the 5-fold axis rather than on any non-unital operator. sign(δ) is C₂-odd, while the centrally-symmetric carrier is C₂-even, so no static functional sets it; only an arrow can. The temporal field (R7–R8), the sole native orientation-carrier, supplies the basepoint that trivialises the otherwise-free ℤ₂ torsor. The five ring-reversing flips of D₅ are within-order/ring-traversal/pole-swap — one and the same bit — consistent with the forced left-handedness of R21–R22.
+Verification.  Stabiliser of the 5-fold axis = D₅ (order 10): five C₅ rotations + five ring-reversing order-2 flips; −1 ∈ 2I. The 5-dimensional ring register matches the causal depth 5 (R7). sign(δ) requires the temporal arrow (no C₂-even functional fixes it).
+GRADE: THEOREM
+
+X.  Amplitude quadrature (Koide form)
+R24 — Q = 1/3 + A²/6, and A = √2 ⇒ Q = 2/3
+Statement.  For native amplitudes a_k = 1 + A·cos(2πk/3 + δ), the quadrature Q = Σa_k² / (Σa_k)² = 1/3 + A²/6, identically in δ. The trig identity Q = 1/3 + A²/6 is a THEOREM (below). The value A = √2 is ASSERTED (referee G6): it requires identifying the cosine amplitude A of a_k with the vector-sum norm |e_A + e_B| of the two within-observers, an interpretive bridge not derived from the construction. Given that identification and A3-independence, A²=2 and Q=2/3; without it, A is unfixed. The mass form √m_k ∝ a_k is a comparison, not part of the identity.
+Premises.  R4 (quadrature), A3 (independence of the two within, L2/L2′).
+Derivation.  Over the C₃ phases, Σ_k cos(2πk/3+δ) = 0 and Σ_k cos²(2πk/3+δ) = 3/2 for every δ. Hence Σa_k = 3 and Σa_k² = 3 + 3A²/2, so Q = (3 + 3A²/2)/9 = 1/3 + A²/6 — independent of δ. For the amplitude (referee Item 3 — stated as an identification, not a derivation). The two within-observers of A3 are unit vectors e_A, e_B in the observer imaginary space Im ℍ; concretely take the orthonormal pair e_A = i, e_B = j (⟨e_A,e_B⟩ = Re(īj) = 0). THE GRANT (what the reader must accept): the amplitude A of the single registered C₃ cosine is the norm of the coherent (coaxial) sum of the two within-contributions, A = |e_A + e_B|; equivalently, two independent unit contributions add in quadrature. Given orthonormality this yields A² = ⟨e_A+e_B,e_A+e_B⟩ = 2 + 2⟨e_A,e_B⟩ = 2, so A = √2 and Q = 2/3. This map — from two within-observer vectors to one cosine amplitude via the vector-sum norm — is an identification (A3 modelling), NOT forced by the carrier; it is the sole thing granted to obtain the number. The tensor-factorisation reading is rejected because it inverts the correlation sign; the additive single-space reading (coaxial additivity) is adopted. HONEST STATUS: the step amplitude-A = |e_A+e_B| is the physics content and is ASSERTED; only the trig identity Q=1/3+A²/6 is THEOREM. This is not the Koide mass relation — masses enter only under the external comparison √m_k ∝ a_k in the consistency layer.
+Verification.  Σcos = 0, Σcos² = 3/2 (C₃ identities); Q = 1/3 + A²/6 CAS-verified and δ-independent; the c = 0 orthogonality shell has 30 elements with Re(īj) = 0; A = √2 ⇒ Q = 2/3.
+GRADE: THEOREM (identity Q = 1/3 + A²/6, δ-independent, m-free) · ASSERTED (A = √2 via the amplitude = |e_A+e_B| identification; hence Q = 2/3)
+
+XI.  Matter as a codimension-3 defect
+R25 — Vertex-link lattice 1⊕3⊕3′⊕5; tick eigenvalues; vector/spinor split
+Statement.  Under the forced left-multiplication transport on the {3,3,5} tiling, matter is a codim-3 (vertex) defect, dual to torsion (codim-2 edge). The vertex-link conjugation representation decomposes as 1 ⊕ 3 ⊕ 3′ ⊕ 5 (all vector / A5-descending; dims 12). The colour triplet is the pair (3, 3′), with tick eigenvalues 4φ and −4/φ; the transport register is the spinor 2 (tick eigenvalue 6φ = 9.708). The A5-descending vector set is {1,3,3′,4,5}; the faithful spinor set is {2,2′,4′,6}.
+Premises.  R1, R3, R5.
+Derivation.  The Euler relation V − E + F − C = 120 − 720 + 1200 − 600 = 0 = χ(S³) makes the vertex the codim-3 locus, one codimension past the codim-2 edge that carries torsion (R12). The vertex link is the icosahedron (12 neighbours, 20 faces), the {3,3,5} vertex figure. Decomposing the 2I-conjugation action on the 12 neighbours against the character table gives multiplicities (1:1, 3:1, 3′:1, 5:1), i.e. 1⊕3⊕3′⊕5 with dims 1+3+3+5 = 12. The colour triplet appears as the tick-split pair (3,3′); 1 and 5 are colourless. The vector/spinor split is by the central character χ(−1)/dim: the A5-descending irreps {1,3,3′,4,5} have χ(−1) = +dim (w = 0); the faithful {2,2′,4′,6} have χ(−1) = −dim (w = 1); each set has Σdim² = 60 = |A5|. (The unprimed dim-4 is the A5-descending vector; the primed 4′ = Sym³ of the fundamental is the faithful spinor.) The map (3,3′,1,5) → specific Standard-Model multiplets is COMPARISON, not derivation.
+Verification.  Conjugation on the 12 neighbours has permutation character [12,12,0,0,0,2,2,2,2]; decomposition multiplicities exactly 1,3,3′,5 (all unit). Tick eigenvalues on the neighbour class (order-10, Re = φ/2): 1→12, 3→4φ = 6.472, 3′→−4/φ = −2.472, 5→0, 2→6φ = 9.708. Vector/spinor split {1,3,3′,4,5}/{2,2′,4′,6}, each Σdim² = 60. Vacuum vertex = trivial defect (link holonomy 0).
+GRADE: THEOREM
+
+XII.  Native mass law
+R26 — mass_d = 12/d; the 5-plet is the unique massless irrep
+Statement.  Mass is the Galois-invariant (½-power) half of the scaling duality. Over the MATTER LATTICE {1,3,3′,5} (R25, the SAME irrep set) the tick eigenvalue λ_d splits into TWO CHANNELS on one mechanism: a Galois-INVARIANT magnitude = MASS, m_d = √|λ_d·λ_d^{gal}|, and a Galois-COVARIANT ratio = AMPLIFICATION, r_d = λ_d/λ_d^{gal}. Spectrum: m = {12, 4, 4, 0}. The two triplets 3, 3′ are a Galois pair (√5 ↦ −√5), so they SHARE the mass channel (both 4) and differ ONLY in the amplification channel (r_3 = −φ², r_3′ = −ψ² = −1/φ²). The mass 3/3′-degeneracy is thus a DERIVED consequence — the mass channel is Galois-symmetric and cannot split a Galois pair — presented openly, not hidden.
+Premises.  R25 (lattice, tick eigenvalues), A4 (M-scaling, Galois eigenlines φ/ψ).
+Derivation.  The neighbour class C has 12 elements of order 10 with Re = φ/2 = cos(π/5), so the SU(2) eigen-angle is θ = π/5. The dim-d irrep is Sym^{d−1} of the fundamental, with character χ_d(C) = sin(dθ)/sin(θ) (Weyl/Chebyshev U_{d−1}). The tick eigenvalue is λ_d = 12·χ_d(C)/d (the class-sum scalar, |C| = 12). Mass is the M-dual geometric mean (the φ-invariant, ½-power half): mass_d = √|λ_d · λ_d^{gal}|, where the Galois conjugate ψ ↔ θ → 3π/5. The key identity |χ_d · χ_d^{gal}| = 1 for d ≠ 5 and = 0 for d = 5 gives the general form mass_d = 12/d for any d∣12. RESTRICTED TO THE MATTER LATTICE {1,3,3′,5} this yields {12,4,4,0}. NOTE (referee G2): the tower {12,6,4,3,·,2} = {12/d : d=1..6} ranges over the Sym^{d−1} set {1,2,3,4′,5,6}, which is NOT the matter lattice; it must not be presented as being over the matter lattice. The physical (matter) spectrum is the four values {12,4,4,0}. The amplification partner is the φ-covariant ratio λ_d/λ_d^{gal} (e.g. −φ² for the triplets, matching 4φ and −4/φ of R25). Because mass is the normalisation-invariant half, the mass-context non-normalisation rule is satisfied by construction.
+Verification.  Symbolic: over the matter lattice {1,3,3′,5} with tick eigenvalues (12; 4φ; −4/φ; 0) and Galois partners, mass = √|λ·λ^{gal}| = {12; 4; 4; 0}. (mass_3: √|4φ·(−4/φ)| = √16 = 4; mass_3′ identical; mass_5 = 0.) Mapping to specific SM masses (12-state vector lattice vs 15-state chiral generation) remains COMPARISON.
+GRADE: THEOREM (matter-lattice spectrum {12,4,4,0})
+
+XIII.  U(1)_Y hypercharge grading
+R27 — Fractional grading Y = −(t/3 + w/2); prime coefficients; anomaly-free
+Statement.  On the reducible multiplet space the hypercharge generator is block-scalar with fractional part forced by the two native gradings: Y ≡ −(t/3 + w/2) mod 1, where t = colour triality (ℤ/3) and w = duality (ℤ/2, the 2I central character: spinor w = 1, vector w = 0). In ×6 units, Y₆ = −(2t + 3w) mod 6 carries the prime coefficients 2 (colour) and 3 (duality). The chiral content is anomaly-free under this grading. The relation t/3 + w/2 + Y ∈ ℤ realises (SU(3)×SU(2)×U(1))/ℤ₆ at the group level. Absolute integer levels are fixed by Tr Y = Tr Y³ = 0 plus the su(2) weight, CONDITIONAL on the fermion multiplet content (K2, in progress).
+Premises.  R18 (triality), R5 (duality via central character), R22 (chirality supplying the asymmetry).
+Derivation.  On the irreducible ℂ³ ⊗ ℍ the joint commutant of the colour action and I ⊗ su(2) is scalar (Schur, commutant dimension 1), so Y is not a generator there but must live on the reducible multiplet space as a block-scalar. The 2I central character splits the irreps into vector {1,3,3′,4,5} (w = 0) and spinor {2,2′,4′,6} (w = 1), each summing to 60. The ℤ/6 = ℤ/3 × ℤ/2 grading forces Y mod 1 = −(t/3 + w/2); equivalently Y₆ = −(2t + 3w) mod 6, the prime-coefficient form. The forced left-handedness (R22) makes the physical content chiral (right-handed states enter as conjugates, opposite level); this chiral asymmetry is exactly what a nonzero anomaly-free spectrum requires — no symmetric content is anomaly-free. The Gell-Mann–Nishijima relation Q = T₃ + Y is mass-founded and is NOT used; Y is intrinsic to the gradings.
+Verification.  Schur commutant dimension 1 on ℂ³⊗ℂ². Central-character split {1,3,3′,4,5}/{2,2′,4′,6}, each Σdim² = 60. On the tested chiral spectrum (Q,L,u_c,d_c,e_c) with Y₆ = −(2t+3w)+6n: Y₆ = {+1,−3,−4,+2,+6}; Σ mult·Y₆ = 0 and Σ mult·Y₆³ = 0 (both anomaly conditions). CONDITIONAL on multiplet content (K2).
+GRADE: THEOREM (fractional grading) · CONDITIONAL (absolute levels, K2)
+
+XIV.  Completed native sector map
+R28 — Every conjugacy class of 2I carries a forced role
+Statement.  The order-4 class is the Clifford/Dirac γ sector (g² = −1); the order-6 class is the ℤ/6 hypercharge lattice (order-3 colour twisted by the central duality). With these, all nine classes of 2I carry a forced role.
+Premises.  R1, R11 (Clifford), R20 (order-3 colour/gravity), R27 (ℤ/6).
+Derivation.  The 30 order-4 elements satisfy g² = −1 for every element, matching the Clifford relation γ² = −I (R11); they form 15 ± pairs, the lifts of the 15 A5 involutions (2-fold axes). The 20 order-6 elements are exactly {−g : g order-3}, each generating ℤ/6 ⊃ ℤ/3 (g²) ⊕ ℤ/2 (g³ = −1) — the native ℤ/6 = ℤ/3(triality) × ℤ/2(duality) charge quantum underlying the (SU(3)×SU(2)×U(1))/ℤ₆ quotient (R27). The centre of 2I is ℤ/2 only (±1); there is no central ℤ/3 (triality is a per-irrep eigenspace grading, R18).
+Verification.  Order-4 count 30, g² = −1 for all; 15 ± pairs. Order-6 count 20 = {−g : g order-3}; each generates ℤ/6. Centre = ℤ/2. Sector map: 1→vacuum, 2→duality w, 3→colour=gravity (2π/3), 4→Clifford γ, 5/10→Dirac (2π/5), 6→ℤ/6 hypercharge.
+Scope.  This completes the class→role assignment; it does not close K2. Assigning hypercharge integer levels still requires selecting which irreps constitute the fermion content and their (t,w) embedding. Tr Y = Tr Y³ = 0 over 2I&apos;s irreps does not by itself fix the content; K2 remains CONDITIONAL.
+GRADE: THEOREM (class assignment) · CONDITIONAL (K2)
+Native sector map (all nine classes).
+Order
+Count
+Native role
+Quantum
+1
+1
+vacuum
+—
+2
+1 (central)
+duality w (ℤ/2)
+—
+3
+20 (single class)
+colour = metric gravity
+2π/3
+4
+30 (g²=−1)
+Clifford / Dirac γ (2-fold axes)
+γ²=−I
+5 / 10
+24 / 24
+Dirac group development
+2π/5
+6
+20 = −(order-3)
+ℤ/6 hypercharge lattice (t×w)
+—
+
+XV.  Fermion phases and the purified δ
+R29 — δ = 2π/3 − 2π/5 − ½·arccos(1/3) (no free parameter)
+Statement.  The generation phase δ, previously written δ = 12° + ε/10 (which reads as fitted constants), is a single native expression: the beat of the two forced torsion developments minus the half tetrahedral dihedral. δ = (2π/3 − 2π/5) − ½·arccos(1/3), identical to π/15 + ε/10, with δ = 12.7356°. It contains no free numeric parameter and is conditional only on arccos(1/3).
+Premises.  R12 (the two developments 2π/3, 2π/5), R16 (√6 half-angle = ½·arccos(1/3)), R24 (amplitude A).
+Derivation.  Start from the corpus form δ = π/15 + ε/10 with ε = 2π − 5·arccos(1/3). Expanding, ε/10 = π/5 − ½·arccos(1/3), so δ = π/15 + π/5 − ½·arccos(1/3) = 4π/15 − ½·arccos(1/3). The identity 4π/15 = 2π/3 − 2π/5 holds exactly, so δ = (2π/3 − 2π/5) − ½·arccos(1/3). Here 2π/3 is the metric/colour development (THEOREM, R12/R20), 2π/5 is the Dirac development (THEOREM, R12); their difference 4π/15 is the beat of the two forced sectors, and ½·arccos(1/3) is the half tetrahedral dihedral (the native √6 half-angle, R16), the single standing conditional. The coefficients {+1, −1, −½} are structural; the ½ is again the dual coefficient. The generation phase is literally the interference of the metric/colour and Dirac developments, offset by the half-dihedral: mass structure within a family is a torsion-interference phase.
+Verification.  Symbolic: 4π/15 − (2π/3 − 2π/5) = 0 and δ_corpus − δ_native = 0 (sympy); δ = 12.7356°. Charged-lepton ratios from a_k with this δ: 1 : 207.4 : 3487 vs measured 1 : 206.8 : 3477 (~0.3%, attributed to early-universe mass variance, not the native form). Q = 2/3 exact and δ-independent.
+Status.  The purification moves the charged-lepton phase from consistency-with-fitted-constants to native, conditional only on arccos(1/3). The remaining fermion-phase quantities (coloured down c = −√3/2 = −half-chord of the 2π/3 hue step, one valid point; sin²θ_W = 1/φ³) remain CONSISTENCY. The earlier closed form c = 2(1−|Q|) is SUPERSEDED (it sits outside the forced within-family structure, which lives in the δ-independent Q branches) and is NOT carried as a live result. The up-quark coloured phase is UNDEFINED (its Koide triple is structurally invalid, Q ≈ 0.849 vs native 0.746). K2 (absolute hypercharge levels) is in progress.
+GRADE: CONDITIONAL (δ, on arccos(1/3)) · CONSISTENCY (remaining phases, sin²θ_W)
+
+Appendix.  Verification index
+Every computational check below was regenerated cold from the 120 vertices of 2I (600-cell coordinates, quaternion multiplication, exact and symbolic linear algebra). No corpus value was normalized or transformed.
+Rung
+Check
+Regenerated value
+R1
+carrier structure
+120 unit quaternions; closed; 9 classes {1,1,12,12,12,12,20,20,30}
+R3
+registration
+all L(g) orthogonal, det +1; L homomorphism
+R5
+channel unital+TP
+ΣK†K = ΣKK† = I; classical λ₂ = φ/2 (mult 4)
+R6
+relaxation arrow
+S: ln120 = 4.79 → 0; det = 0; gap = 1/(2φ²) = 0.191
+R7
+causal depth
+graph diameter 5; shells {1,12,32,42,32,1}; unique antipode
+R8
+cross-scale beat
+order-30 action; 4 orbits of 30; φψ = −1, φ+ψ = 1
+R9
+spiral / spreading
+order-30 orbit winds (3,−3) on Hopf planes; shells 12→32→42
+R10
+generation
+left-mult ℤ/3 = 40/40/40; [L_outer,C_inner]=0; 9 joint labels
+R11
+Clifford vs transport
+γ² = −1; full q has Re = φ/2 so L(q)² ≠ −I
+R12
+flat + two developments
+proper holonomy 0°; SO(3)-angle of forward products: triangle 72°=2π/5, edge-link 120°=2π/3 (convention stated)
+R13
+non-unification
+⟨g₅,g₃⟩ = 2I (all 120)
+R14
+κ via Milnor
+[i,j] = 2k; ¼|[i,j]|² = 1; κ = (π/3)²
+R15
+Regge–Einstein
+G_nat = 2φ²π²/9 = 5.742; Bianchi/Schläfli = 0
+R16/R17
+√6, 11 (unconditional)
+√2=|i−j|, √3=2|Im|(order-3) ⇒ √6=√2·√3; T₅(√(2/3))=−11√6/27; arccos-free
+R18
+colour/flavour MUB
+|⟨D|P⟩|² = 1/3 (all 9); DP = ωPD
+R19
+su(3)_c native
+⟨log P, log D⟩ Lie-closure dim = 8
+R20
+colour ≡ gravity
+single order-3 class (20, Re −½); order-6 = −(order-3)
+R21
+antiprism chirality
+link 1+5+5+1; 36° twist; retrograde 288°+ε = 295.356°
+R22
+forced parity
+L homomorphism; R anti-homomorphism; Casimir j=½ vs j=1
+R23
+chirality current
+D₅ stabiliser (order 10); 5 ring-flips = causal depth 5
+R24
+quadrature
+Σcos=0, Σcos²=3/2; Q = 1/3+A²/6; A=√2 ⇒ 2/3
+R25
+matter lattice
+conj char [12,12,0,0,0,2,2,2,2] ⇒ 1⊕3⊕3′⊕5; 3→4φ, 3′→−4/φ, 2→6φ
+R26
+mass law (matter lattice)
+over {1,3,3′,5}: mass = {12,4,4,0}; 3,3′ Galois-share mass 4; mass₅=0
+R27
+hypercharge
+commutant dim 1; ΣY₆ = 0, ΣY₆³ = 0
+R28
+sector map
+order-4: 30, g²=−1; order-6: 20 = −(order-3); centre ℤ/2
+R29
+δ purification
+4π/15 = 2π/3−2π/5 (exact); δ = 12.7356°
+
+End of Proof Ladder. Rungs are ordered by dependency; each consumes only results proven above it. The finite-group computations are THEOREM and reproducible from the 120 vertices of 2I. Following the independent review, several PHYSICAL IDENTIFICATIONS are honestly downgraded: the selection of the carrier 2I (R1) is ASSERTED (dim-4/non-crystallographic steps not forced); A=√2 hence Q=2/3 (R24) is ASSERTED (amplitude identification); generation count 3 (R10) is ASSERTED given A3; the teleparallel/torsion=gravity reading (R12/R14/R15) is CONJECTURE and the Regge–Einstein relation is a DEFINITION; su(3)=colour (R19) and the parity identifications (R21/R22) are COMPARISON. The single conditional premise arccos(1/3) survives only in the δ term (R29); √6 and prime 11 are unconditional (R16–R17). The honestly-flagged open problems (up-quark coloured phase; K2 absolute hypercharge levels; multi-source Regge–Einstein) are left open. No value was normalized or transformed.
+
+<!-- part: word/endnotes.xml -->
+
+<!-- part: word/fontTable.xml -->
+
+<!-- part: word/footnotes.xml -->
+
+<!-- part: word/numbering.xml -->
+
+<!-- part: word/settings.xml -->
+
+<!-- part: word/styles.xml -->

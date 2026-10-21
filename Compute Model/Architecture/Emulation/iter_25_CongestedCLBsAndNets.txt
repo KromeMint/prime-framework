@@ -1,0 +1,11 @@
+List of CLB Tiles
+CLEM_R_X41Y64
+CLEL_R_X41Y64
+CLEM_X32Y91
+CLEL_R_X32Y91
+CLEM_X24Y76
+
+List of Congested Nets
+u_m/feed_idx_reg_n_0_[1]_repN_4
+u_m/mem_reg[669][10]
+

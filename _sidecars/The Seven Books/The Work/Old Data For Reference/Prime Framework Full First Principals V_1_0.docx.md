@@ -1,0 +1,108 @@
+<!-- DERIVED SIDECAR. Not authoritative; the .docx is.
+     source: The Seven Books/The Work/Old Data For Reference/Prime Framework Full First Principals V_1_0.docx
+     route:  zip
+     regenerate: python3 tools/extract_sidecars.py -->
+
+<!-- part: word/document.xml -->
+
+Prime Framework: Complete First-Principles Foundation
+A self-contained derivation manual of first-order axioms, definitions, theorems, and principal emergent results
+This document presents the minimal, self-contained axiomatic and mathematical foundation of the Prime Framework. It is designed so that an independent reader can reconstruct the core objects, prove the key theorems, and derive the principal emergent results, including uniqueness of distinguishability, emergent geometry, G2 unification and color, mass generation, and vacuum suppression, without external references.
+
+1. Axiomatic Foundation
+1.1 Core Information-Theoretic Axioms (R-Series)
+R6 (Representation Space). Physical states are represented as unit vectors, or archons, in a Hilbert space ℋ. Distinguishability is measured by inner products.
+R9 (Invariance). The distinguishability measure I(p,q) is invariant under unitary transformations on the representation space.
+R10b (Additivity). For independent subsystems or chained projections, distinguishability adds: I(p,r)=I(p,q)+I(q,r), when q is an intermediate state in a projection chain.
+R12b (Cauchy Functional Equation Constraint). The measure satisfies a Cauchy-type equation under composition of distinguishability costs, subject to continuity or monotonicity.
+R13 (Monotonicity). Greater geometric or informational separation implies strictly higher distinguishability cost.
+R14–R15b (Normalization and Base-2 Scaling). The measure is normalized so that I(p,p)=0 and scaled in base-2 bits:
+I(p,q)=−log₂ |⟨p ∣ q⟩|².
+1.2 Uniqueness Theorem (M20 Q1)
+Under R9, R10b, R12b, R13–R15b, together with continuity or monotonicity from the R axioms, the functional form I(p,q)=−log₂ |⟨p ∣ q⟩|² is the unique solution satisfying all constraints.
+Proof sketch. The Cauchy equation, together with invariance, additivity, and monotonicity, forces the logarithmic form. Base-2 normalization fixes the constant. The full proof follows standard methods for Cauchy equations on positive reals with monotonicity.
+1.3 Mathematical Structure Axioms (M-Series)
+M21 (Projection Mechanics). There exists a projection operator T on density/profile space that converges to a least fixed point P, with Scott-continuity. The intertwining equations hold: T∘P=P∘T=P.
+M22 (Emergent Metric). The metric on spacetime emerges from the Hessian of the information density log ρ₃.
+M24 (Beta Functions). Running of couplings includes G2 Dynkin indices plus curvature corrections from the spectral triple.
+2. Core Mathematical Objects
+2.1 Distinguishability Function
+I(p,q)=−log₂ |⟨p ∣ q⟩|².
+This expression is unique by the theorem above.
+2.2 Information Density Profile ρ₃
+A non-negative function on the representation/spacetime support satisfies the normalization ∫ρ₃=1, or the appropriate measure, together with smoothness. It encodes local information density. A typical geometrically motivated ansatz is Gaussian plus constant plus weak H4 modulation, with parameters fixed by fixed-point conditions.
+2.3 Emergent Metric
+gμν=∂μ∂ν log ρ₃ + λημν + I(p,q)-corrections.
+Curvature scalars, including R and Rμν, are functionals of the Hessian of log ρ₃.
+2.4 Projection Operator and Fixed Point
+The operator T is a Scott-continuous operator on a suitable function space of densities or profiles. The least fixed point P satisfies the intertwining equations and minimizes Veff.
+2.5 Effective Potential
+Veff=∫ρ₃[I(p,q)+δVρ₃+δVcurv] dV.
+Here, δVcurv expands in curvature invariants from the Hessian of log ρ₃, with Seeley–DeWitt coefficients from the spectral triple.
+2.6 Spectral Triple
+The spectral triple is (𝒜,ℋ,D), where 𝒜 is the algebra of observables or functions on the representation space, ℋ is the Hilbert space, and D is the Dirac operator, consisting of a G2-equivariant part plus Hessian/overlap perturbations.
+The spectral action Tr f(D/Λ) provides regularization and the effective action. Its heat-kernel expansion yields Einstein-Hilbert and higher-curvature terms.
+2.7 M19 Categories and G2 Branching
+Five geometric categories assign Standard Model quantum numbers. The G2 branching, verified combinatorially, is 𝟟→𝟙⊕𝟛⊕𝟛̄ and 𝟙𝟜→𝟠⊕𝟛⊕𝟛̄. SU(3) color emerges as the stabilizer/maximal subgroup.
+
+3. Key Theorems and Derivations
+3.1 Uniqueness of I(p,q)
+The uniqueness of I(p,q) follows from the Cauchy constraint together with invariance, additivity, monotonicity, and base-2 normalization, as stated in Section 1.2.
+3.2 Emergent Metric and Curvature
+From the definition of gμν, the Ricci scalar and higher invariants are direct functions of ∇²log ρ₃ and ∂μ∂ν log ρ₃.
+The curvature correction expands as δVcurv=αR+βR²+γRμνRμν+⋯, with coefficients from the spectral action. Substituting the Hessian gives explicit dependence on derivatives of ρ₃.
+3.3 Fixed-Point Condition for Profile Parameters
+For example, stationarity with respect to σ, expressed as ∂Veff/∂σ=0, yields the self-consistent equation balancing overlap cost, Gaussian spread, and curvature feedback. The three-dimensional gradient-flow evolution of ρ₃ numerically realizes convergence to this fixed point.
+3.4 Vacuum Suppression
+Layered distinguishability across projection depth N and characteristic ΔI, read from 600-cell overlaps, gives Λeff∼M⁴ exp(−c·ΔI·N).
+Here c=1 is the natural normalization from bit scaling, ΔI≈4 comes from averaged class overlaps, and N≈5 comes from projection layers. Curvature corrections from the Hessian increase the effective exponent.
+3.5 Mass Generation (Effective Yukawa)
+Masses arise as mf∝√If · veff(ρ₃ minimum), where veff is set by the fixed-point profile minimum and by color/generational overlaps from M19 plus G2 branching. Running uses G2 beta functions with curvature corrections.
+3.6 G2 Unification and Color Emergence
+G2 at high scale branches to SU(3)c together with weak and hypercharge factors. Color triplets are direct outputs. Stabilizer combinatorics in the 600-cell confirm S₃=Weyl(SU(3)).
+
+4. Combinatorial Verifications: 600-Cell and 24-Cell
+The 600-cell has 120 vertices, corresponding to the binary icosahedral group 2I, with symmetry H₄ of order 14,400, denoted 2A₅².
+Verified: Icosian closure (group under quaternion multiplication).
+H₄ action = simultaneous left/right multiplication.
+Overlap spectrum and class structure uniform.
+Stabilizers: orders 10, 6, 10 (class-2 stabilizer = S₃ = Weyl(SU(3))).
+G2 root system: 12 roots with length ratio √3.
+Neighborhood counts per vertex: 24 + 40 + 24 + 30 + self = 120.
+Links to E₈ root system via icosian construction.
+The 24-cell has 24 vertices, corresponding to the binary tetrahedral group 2T.
+Supports neighborhood and stabilizer checks (24 class-1 neighbors reference).
+Quaternionic realization consistent with the chain.
+These finite geometries provide rigorous, checkable verification of branching, overlaps, and stabilizers without continuous assumptions.
+
+5. Numerical and Computational Support
+Three-dimensional evolution of ρ₃. Gradient flow on Veff over grids, for example 32³, demonstrates convergence, curvature-proxy shifts of +30.1%, and stability under feedback. This numerically realizes the fixed-point dynamics.
+Diagonalization of D. Toy matrices, scaled to 50×50 or larger and symmetry-reduced toward 600-cell representations, show bounded spectra and confirm UV regularization. Full non-perturbative physics follows from the exact spectral action on the diagonalized operator D.
+
+6. Independent Derivation of Major Results
+Start with axioms R9–R15b together with the M-series axioms, then prove uniqueness of I(p,q).
+Introduce ρ₃ and define the emergent metric from its Hessian.
+Define projection (T) and prove existence of least fixed point (P) with intertwining.
+Construct Veff and derive fixed-point equations for profile parameters.
+Introduce the spectral triple, apply the heat-kernel expansion, and derive curvature terms in Veff and the beta functions.
+Introduce M19 and G2 branching to derive color SU(3) and quantum-number assignments.
+Use 600-cell combinatorics to verify overlaps, stabilizers, and branching consistency.
+Compute vacuum suppression from layered ΔI and curvature feedback.
+Derive masses from overlaps + profile minimum + running.
+Numerical evolution and D-diagonalization provide non-perturbative checks.
+All steps are internal to the axioms, definitions, and verified combinatorics.
+
+This foundation is complete at first order. Higher-order refinements, including full non-perturbative gravity and exact ab initio masses without residual profile motivation, are technical extensions built on the same objects.
+The result is a self-contained starting point for reconstructing or extending the Prime Framework independently.
+
+<!-- part: word/fontTable.xml -->
+
+<!-- part: word/numbering.xml -->
+
+<!-- part: word/settings.xml -->
+
+<!-- part: word/styles.xml -->
+
+<!-- part: word/theme/theme1.xml -->
+
+<!-- part: word/webSettings.xml -->

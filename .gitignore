@@ -1,0 +1,57 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Prime Framework — what this repo deliberately does NOT track.
+#
+# Rule of thumb: if it is REGENERABLE from something tracked here, it is ignored.
+# If it is a document, a derivation, a ledger or an attestation, it is tracked —
+# including every superseded version, because the road to the current state is
+# part of the record (CO, 212355Z OCT 26).
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Python environments and caches (1.6 GB of VTK + PySide6; pip restores it) ──
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+**/.pytest_cache/
+
+# ── IDE state ──
+.idea/
+.vscode/
+
+# ── Vivado / FPGA build output. 298 MB, all regenerable. ──
+# The authoritative, provenance-stamped copies of the real silicon evidence live
+# in the icosian-lattice-computer repo; duplicating build products here would
+# bloat history for bytes that are already attested elsewhere.
+.Xil/
+**/.Xil/
+*.bit
+*.dcp
+*.ltx
+*.jou
+*.rtd
+*.pb
+vivado*.log
+vivado*.backup.log
+vivado*.backup.jou
+
+# ── PyInstaller / packaged binaries (600 Cell Studio dist, ~13 MB of DLLs) ──
+# Source is tracked; the frozen build is not.
+**/dist/
+**/build/
+*.dll
+*.so
+*.pyd
+
+# ── OS noise ──
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.~lock.*#
+
+# ── Scratch ──
+/tmp/
+*.tmp
