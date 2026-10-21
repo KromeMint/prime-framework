@@ -1,0 +1,332 @@
+<!-- DERIVED SIDECAR. Not authoritative; the .docx is.
+     source: history/Rosetta-17JUL-Archive/The Seven Books/The Work/Old Data For Reference/Current Standing Documents V_1/PrimeFrameworkForwardThesisCurrent.docx
+     route:  zip
+     regenerate: python3 tools/extract_sidecars.py -->
+
+<!-- part: word/comments.xml -->
+
+<!-- part: word/document.xml -->
+THE PRIME FRAMEWORK
+Consolidated Milestone — Cotemporal Slate of Discovery
+Observer-Layer Derivation of the Structural Preconditions of Physics
+Demon-free: no term derives from or presupposes mass–energy equivalence. All results are dimensionless invariants over ℤ[φ].
+
+Contents
+TOC \h \o &quot;1-2&quot;
+
+0. Front Matter
+0.1 Scope and Commitment
+This document consolidates the most-developed, current, and mutually consistent state of the Prime Framework into a single cotemporal slate, from which subsequent work continues. The framework derives — rather than posits — the structural preconditions of physics from a small set of observer/adjacency axioms on the binary icosahedral group 2I (the 600-cell). The load-bearing observer layer (Parts I–VII) is strictly demon-free: no quantity originates in, or is calibrated against, E = mc², a Lorentzian metric, an eigenvalue promoted to a mass, or any imported Hilbert-space construct. Every result is a rank, kernel dimension, multiplicity, character value, winding number, holonomy angle, or golden-ratio power in ℤ[φ], φ = (1+√5)/2. Mass-facing material is quarantined in Part VIII and may not feed back into I–VII.
+No imported space. The framework does not assume a Hilbert space, a background metric, or any external space-from-number construction. Its registration space is derived: the inner product is the real part of the quaternion product, ⟨a,b⟩ = Re(āb), and its relational content is the nine-shell overlap (Gram) structure on the 120 carrier vertices. This yields a finite-dimensional inner-product structure — a Hilbert-parallel — forced by the carrier, not posited. Where the source record said “Hilbert geometry,” read “the derived Re(āb) inner product,” cold and native. The same holds for every named parallel in this document (e.g. the overlap density ρ=c² mirrors the Born form, the reduced trace mirrors an eigenvalue): the object is derived cold from the carrier and merely coincides with the common construct; the name marks the coincidence, never an injection.
+0.2 Precedence Table (contested results)
+Source documents were not produced on concurrent understanding. Where they conflict, the value below is canonical; superseded readings are retained only in the retraction ledger (Part IX).
+Result
+Canonical (current) statement
+Supersedes
+Amplitude quadrature Q = 2/3
+Single-space quadrature Q = 1/3 + A²/6; A=√2 ⇔ two-within orthogonality (⟨e_A,e_B⟩=0). Native, in the derived Re(āb) space. The mass-space Koide formula is the IMAGE of this under an amplitude→mass transposition NOT taken.
+The label “Koide” (imports mass-space transposition); mass-parametrization verification
+F8 generation grading γ
+γ SELECTS the 3 isotypic block over 3′ — direction forced, robust across all transports (per-dim ratio 3.6 at ring transport). 3′ is NOT annihilated (active ~1/6); grading imperfect (cross ≠ 0). A one-sided selector, not a clean projector-difference.
+P11.2 clean-annihilation claim (3′→10⁻¹²) — NOT reproduced on the real carrier; neighbour-shell ∼8×; proxy 0.868
+Generation count = 3
+Rests on A3 servicing C₃ (Schur-forced uniform tensor factor); NOT produced by γ.
+“3 eigenspaces on the fermion carrier” (Schur-refuted)
+KO / real structure
+Real structure = the deck (unique free central involution on the carrier); computed on C¹²⁰, not a single ℍ-fiber.
+L_i / right-mult single-fiber computation
+A4 ascent
+Fibonacci dilation M (×φ, central, infinite order); distinct from the order-2 Galois map φ↦−1/φ.
+“Galois automorphism as self-similar ascent”
+Leak cascade
+Categorically dead: global leak 108° (trace −1/φ, golden) vs cell leak ε (arccos(1/3), transcendental) cannot relate by any algebraic factor.
+“cell ε = global leak / N”
+0.3 Status Vocabulary
+Tag
+Meaning
+FORCED
+Compelled by the architecture; no admissible alternative.
+DISCHARGED
+A bridge whose residual condition is proven.
+VERIFIED
+Established by exact computation on the raw carrier.
+CONDITIONAL
+Holds under a named, stated condition.
+SUPPORTED
+Established but not yet forced.
+INHERITED
+A boundary datum carried at construction, not derived from the interior.
+CONJECTURE
+Well-posed, not yet proven.
+OPEN
+Not yet settled; a stated gap.
+
+Part I — Axioms
+A1–A5 with the adjacency axiom split into A2a/A2b/A2c; each split edge is forced (Part-proof P0). L2 and L3 are elevated to axiomatic status as the hinges of the construction, though both are independently proven.
+Axiom
+Statement
+Forces
+A1 Cold derivation
+Derived by cold execution from first principles; nothing imported from established physics, in particular nothing presupposing mass–energy equivalence.
+The discipline; demon-free as a hard constraint.
+A2a Locality
+Information transfers only along the minimal generating shell of the carrier.
+Nearest-neighbour (φ/2) adjacency as atomic generator.
+A2b Atomicity
+One tick = one adjacency transfer, indivisible as propagation.
+Quantised propagation-time; one hop per tick.
+A2c Granularity
+Within a tick: apply ≼ agree ≺ arbitrate ≺ transport.
+Sub-hop causal poset; the arrow within a tick; sign(δ).
+A3 Trinary observer
+Two independent within-observers (applier, agreer); one external arbiter holding the global view, chirality, tie-breaking.
+3+1 split; independence ⇒ A=√2, Q=2/3; arbiter chirality = conserved ℤ₂; servicing C₃.
+A4 Invariant scalability
+Self-similar at every scale; no privileged absolute scale; observer algebra finite-dimensional.
+Ratios-only; finite-dimensionality (L3); ascent = ×φ.
+A5 Non-colinearity
+No three registrations colinear; configuration non-degenerate.
+Kills crystallographic rivals; forces H4 / the 600-cell.
+Consequence chain. A5+A4 ⇒ carrier 2I/600-cell. A2a ⇒ adjacency graph. A2b ⇒ tick quantum. A2c+A3 ⇒ sub-hop order and sign(δ). A4+L3′ ⇒ observer algebra ℍ. A3 independence ⇒ A=√2, Q=2/3. All demon-free.
+Part II — Carrier and Observer Algebra
+D1 — Carrier (FORCED)
+A4+A5 force the carrier to be the 600-cell: 120 vertices = the binary icosahedral group 2I ⊂ SU(2), shell 1+5+5+1, dihedral arccos(1/3). Five tetrahedra per edge gives positive deficit (spherical S³); six would be flat/hyperbolic and is excluded. Vertex-transitivity plus group closure selects the 600-cell uniquely. VERIFIED: all 120×120 products lie in the set; free antipodal involution q↦−q.
+D2 — Observer algebra ℍ (FORCED, two convergent routes)
+Route A (dynamical): registration is injective left-multiplication (L3′); injectivity forbids zero divisors; A4-finiteness makes each nonzero L_a bijective ⇒ division algebra; associativity (A3 global view) + Frobenius ⇒ ℍ (ℝ, ℂ excluded: too few orthogonal imaginary directions for two within). Route B (representation-theoretic): the defining 2-dim rep of 2I has Frobenius–Schur indicator −1 and Schur index 2 over ℚ(φ), so its minimal splitting algebra is ℍ. Convergence of an endomorphism-algebra and a splitting-field argument on the identical object is the strong internal evidence.
+L3′ — Registration is left-multiplication (DISCHARGED, continuity-free)
+Registration preserves the nine-shell overlap (Gram) structure; on the rank-4 spanning vertex set, a Gram-preserving map is the restriction of a unique linear isometry — forced without any continuity, measurability, or boundedness assumption. Pathological additive (Hamel) maps are excluded because they alter cross-shell overlaps.
+Derived inner-product space (Hilbert-parallel). The space registrations act on is not assumed. It is the ℍ-fiber over each carrier vertex, with inner product ⟨a,b⟩ = Re(āb) and relational structure the nine-shell overlap spectrum (R7). Finite-dimensional, forced by D1–D2, continuity-free. Any subsequent “Hilbert-space” phrasing denotes this derived structure, never an imported one.
+
+Part III — Tick Dynamics (the single generator)
+D6 — The tick. T = R_loc ∘ U is the unique dynamical generator consistent with A2a–A2c, A3, L3: a local co-rotating rank-3 registration composed with coherent transport U (edge-supported ℍ-rotation by the per-edge deficit share about the arbiter axis). VERIFIED: rank(T)=475/480 (injective on the 475-dim physical sector); non-normal (directed, C₂-odd); non-unital. Every result below is a consequence of this one operator.
+Consequence
+Statement
+Status
+D5 Curvature
+D² = Δ + κ, κ = ε²/4 uniform across all sites (coherent orientation). κ is a holonomy angle-squared, NOT Riemannian R/4 and NOT an eigenvalue.
+DISCHARGED, conditional on coherent orientation; exact κ is Gap G1
+D7 Entropy gradient
+Iterated tick drives von Neumann entropy strictly monotone (6.17→5.80→5.67→5.55→5.45→5.37 over 5 ticks). Non-conserved gradient = the native arrow of time.
+VERIFIED
+D8 Chirality current
+ker(T) is exactly 5-dim, pure imaginary, isotropic [0,⅓,⅓,⅓]; charge exactly conserved under transport but the subspace circulates ([P_χ,U]≠0). A flowing conserved current.
+VERIFIED
+D9 Sign torsor
+sign(δ) is C₂-odd; geometry is C₂-even, so no static functional sets it. The directed tick trivializes a free ℤ₂-torsor. Ring-traversal, within-order, pole-swap are one D₅-flip bit.
+FORCED (mod axiom-completeness, Gap G4)
+D10/F8 Generation grading
+γ = (I−P_χ)UP_χ grades the two isotypic blocks non-circularly; see Part III.1.
+VERIFIED (mechanism); count via A3
+III.1 — F8 resolved (current canonical form)
+The three historically divergent γ-magnitudes are three different computations, not three values of one quantity:
+Computation
+Object / domain
+Result
+Rôle
+Neighbour-shell
+γ itself, NN shell
+∼8× (both small)
+Earliest; superseded
+Full-carrier (from scratch)
+G=(γ+γ†)/2, real P_χ (rank 5), true 3/3′ isotypic (dim 75/45), ring transport
+‖G|₃‖=0.358, ‖G|₃′‖=0.059, ratio 6.05, cross 0.061
+Canonical: SELECTS 3 (3′ not annihilated)
+Proxy
+Proxy triplets, k=3..20
+ratio 0.868, 0.0% spread
+Mechanism / placeholder-independence only
+Ruling (revised, from-scratch re-derivation). (i) On the real carrier γ SELECTS the 3 block over 3′ — 3 is more active for every transport tested; the direction of selection is forced and robust. (ii) The selection is maximal under ring (order-5) transport (ratio 6.05, per-dim 3.6) and ~2–3 for others. (iii) 3′ is NOT annihilated and the cross term ‖P₃′G P₃‖ ≠ 0 always — so γ is a one-sided SELECTOR, not the clean projector-difference P₃−P₃′. The earlier P11.2 exact-annihilation claim (3′→10⁻¹²) is NOT reproduced and is withdrawn. (iv) γ furnishes selection; it does NOT furnish the count 3 (A3, III.2) nor resolve the block into three modes (Gap G2 stands, sharper). Non-circularity holds: the tick transport is left-multiplication (not conjugation), hence non-I-equivariant, which is exactly why it can grade the conjugation-isotypic blocks.
+III.2 — Generation count (Schur-forced on A3)
+On the irreducible defining rep V, any I-equivariant operator is scalar (Schur) — generation cannot be an eigenspace decomposition of V. It must be a multiplicity/tensor factor. The regular-rep route (multiplicity = dimension) is rejected: it gives 3 only for 3-dim irreps, but generations are observed uniform. The surviving structure is fermion carrier = (charge irrep)₂ᵢ ⊗ (servicing C₃), a uniform tensor factor identical across all charge sectors, giving exactly 3. FORCED given A3 (servicing cycle length 3 = apply/agree/arbitrate roles); not forced independently of A3.
+
+Part IV — Native Invariants and Field Equations
+Id
+Expression
+Content
+Status
+R1
+ρ = c²
+Overlap density (derived); mirrors the Born form — a parallel, NOT a Born-rule injection
+VERIFIED
+R2
+I = −logρ = −2log|c|
+Native information (additive, A4-invariant)
+FORCED
+R3
+A² = 2 + 2c
+Interior amplitude from contribution overlap
+VERIFIED
+R4
+Q = 1/3 + A²/6 = 2/3 + ρ_c/3
+Amplitude combination (NOT a mass ratio)
+VERIFIED
+R5
+ε = 2π − 5·arccos(1/3) = 7.3561°
+Frustration deficit, 5 tets/edge
+VERIFIED
+R6
+κ = ε²/4
+Coherent-frustration holonomy scalar
+CONDITIONAL; from-scratch: only P4.1 (flat relational) proven; κ=ε²/4 NOT re-derived, gated G1
+R7
+c ∈ {±1,±φ/2,±½,±1/2φ,0}
+Overlap spectrum; c=0 shell = 30 vertices
+VERIFIED
+F1
+𝒜 = ℍ, L_a injective ∀a≠0
+Carrier/algebra
+DISCHARGED (L3′, A4)
+F2
+A=√2 ⇔ ⟨e_A,e_B⟩=0 ⇔ Q=2/3
+Single-space amplitude quadrature (NOT Koide; that is its mass-space image)
+DISCHARGED (native, no mass, derived Re(āb) space)
+F3
+D² = Δ + (ε²/4)·1
+Dirac square / curvature
+DISCHARGED (cond. coherent orientation)
+F4
+T = R_loc∘U, rank 475/480
+Tick evolution
+VERIFIED
+F5
+S(Tⁿ⁺¹ρ)−S(Tⁿρ) = −Γ_n ≤ 0
+Entropy gradient / discrete H-theorem
+VERIFIED
+F6
+T·J_χ = 0, dim J_χ = 5
+Chirality continuity (circulating)
+VERIFIED
+F7
+sign(δ) ∈ ℤ₂-torsor, trivialized by T
+Sign torsor
+FORCED (mod G4)
+F8
+γ = (I−P_χ)UP_χ, γ|₃ ≠ γ|₃′
+Generation grading (see III.1)
+VERIFIED (mechanism)
+F9
+|δ| = 12° + ε/10 = 12.7356°
+Charged-lepton phase (mass-facing)
+CARRIED, bracketed (Part VIII)
+Part V — Standard-Model Structure (demon-free)
+Result
+Native form / mechanism
+Status
+su(2)_L
+Im ℍ, structure constants 2ε; deck = centre; singlet = Re ℍ (arbiter); left-selective by closure bound C=π/hop.
+FORCED
+su(2) field strength
+Frustration ε per edge; non-abelian (720 edge-axes span Im ℍ, rank 3; adjacent holonomies non-commuting).
+FORCED
+U(1)_Y
+The beat: relative O_a/O_b phase, quantum 2π/30; abelian, commutes with common su(2).
+SUPPORTED
+sin²θ_W
+1/φ³ = 0.236068 (measured 0.23122). Unique golden power in range; derivation requires g/g′=√(2φ), not yet forced.
+IDENTIFICATION (derivation OPEN)
+Charge quantization
+ℤ/6 winding (deck × colour-slot); observable = deck-even thirds {0,1/3,2/3,1}.
+FORCED
+Colour su(3)
+Sourced by 3 observers on the slot space; dim-8 rank-2 compact closure from native ℤ/3 shift + phase; not an ℍ-subalgebra.
+THEOREM-grade
+Fermion content
+2 left doublets (2-dim irreps) + 4 right singlets (decoupled forbidden right-doublets); ν_R predicted.
+DERIVED
+Hypercharge / anomaly
+Y = Q − T₃ (no imposed ½); all four native anomaly traces vanish (colour-weighted 3:1).
+DERIVED
+Fermi statistics
+Interior-pair exchange = g⁵ = −1 (deck); distinct from chirality ℤ₂.
+FORCED
+Part VI — Number-Theoretic Closure
+The framework&apos;s data close as an arithmetic object at both ends.
+Result
+Statement
+Status
+Ascent M
+×φ = [[0,1],[1,1]] on {1,φ}; det Mⁿ = (−1)ⁿ = deck; trace = L_n; central in ℍ, commutes with the clock.
+FORCED
+Abelian tower
+ℚ ⊂ ℚ(φ) ⊂ ℚ(ζ₅) ⊂ ℚ(ζ₃₀) ⊂ ℚ(ζ₆₀); degrees 1-2-4-8-16; terminates at conductor 60 (= Cycle); deck field-trivial.
+FORCED (Kronecker–Weber; native primes 2,3,5)
+Lower closure
+ℚ(φ) ramifies only at 5; different (√5), discriminant 5. φ self-grounded on the ring prime.
+FORCED
+Ring rigidity
+Aut of terminal Galois group = 2⁶·3, 5-free through the derived series; ring is automorphism-rigid.
+FORCED
+
+Part VII — Cross-Scale Structure (current front)
+VII.1 — The global 4×H30 decomposition (NEW, FORCED)
+The order-30 element C = g₅·v·g₆ (order-5 left ⊗ order-6 right = ring ⊗ servicing) acts on the 120 vertices with exactly four disjoint orbits of size 30 (VERIFIED: 120/30 = 4, free action). These are the four global H30 circuits — the ring(5)×servicing(6) = 30 structure realised at carrier scale. Within a C-orbit the step is uniform 144° (2cos144° = −φ, golden). This is distinct from the nearest-neighbour equatorial band, whose traversal is the two-fold 29×36° + 1×144° pattern with a 108° (= −1/φ trace) global defect.
+VII.2 — The 33 invariant (VERIFIED)
+33 = 3×11 recurs across scales: cell register-11 (10 ring + 1 bit) × trit-3; global loop winding 1188° = 33×36°; cyclotomic conductor 33 = 3×11, where 11 (the H4 exponent) first enters as field structure — the first prime beyond the native {2,3,5}. The n/10 form recurs: 1188° = 33×(360°/10), reproducing the cell&apos;s base+base/10 at global scale.
+VII.3 — Leak cascade: dead; coupling: well-posed but gated (current status)
+The identity cascade (“cell ε = global leak / N”) is proven false: the global leak (108°, trace −1/φ, golden, in ℤ[φ]) and the cell leak (ε, from arccos(1/3), not algebraic-clean) are categorically different objects; no φ-ladder, golden factor, or rational multiple can relate them.
+Reframe (live). A holonomy coupling — a composition of rotations — is NOT an algebraic field operation, so it can legitimately carry a golden-cosine input to a rational-cosine output such as arccos(1/3), escaping the impossibility wall. Two facts are forced: (i) the coupling connection must be the frustrated (dihedral) one, since the exact relational triangle holonomy is identically flat (telescopes to 1); (ii) the triangle-holonomy magnitude is connection-construction-dependent (0.110×ε by dihedral-about-relational-axis; 1.40×ε by the earlier ad-hoc triangle), so it is NOT canonical. The coupling is therefore well-posed and admissible but gated on Gap G1 — the exact frustrated spin-connection — the same unconstructed object that gates κ. Closing G1 makes the coupling test decisive: apply the canonical frustrated holonomy around the global 4×H30 structure and check it delivers ε per cell.
+
+Part VIII — Mass Boundary (QUARANTINED)
+Nothing in this Part may feed back into Parts I–VII. These are the sole mass-facing quantities; each is bracketed per A1.
+Quantity
+Native form
+Status
+Charged-lepton phase
+|δ| = 12° + ε/10 = 12.7356°; 12° = gcd(72°,60°). Fits all three to 0.3%.
+CARRIED, bracketed; 0.3% residual OPEN (O5)
+Mass–energy relation
+M ∼ L², E ∼ L⁻¹, M·E ∼ L (product, not E=mc²).
+Scale-weights forced; unit coefficient OPEN
+Mass tiers
+φ⁴ (1 site), 2+2√5 (3 sites), 3φ² (5 sites); off-nodal residual exact in ℤ[φ].
+SUPPORTED / VERIFIED exact
+Redshift
+z_seg = exp(εφ²/10)−1 = 0.03418; 1+z = (1+z_seg)^m; no metric expansion.
+SUPPORTED (shape); anchor needs scale-fix
+Dark energy
+Edge-inversion fixed point x* ≈ 0.603 (bare 1/φ); observed ≈ 0.68.
+INFERRED / OPEN
+Koide image
+The mass-space Koide relation Q=(Σm)/((Σ√m)²) coincides with the native 2/3 ONLY under the amplitude→mass transposition, which is not taken. Recorded for reference; never used natively.
+BRACKETED (transposition not taken)
+Part IX — Gaps, Open Items, Retractions
+IX.1 Gaps
+Gap
+Statement
+Nature
+G1
+Exact frustrated spin-connection unconstructed; κ = ε²/4 only to 96% (ε/5 placeholder). Also gates the VII.3 coupling.
+Computational
+G2
+γ (spatial) SELECTS the 3 block but does not resolve it into three modes. Sharpened: resolution is the TEMPORAL C₃ (generation factor of H6 = C₂×C₃, C₆⊄I), which commutes with the spatial I-action (Schur) and so acts on the block&apos;s multiplicity space — orthogonal to γ. ring(5)×H6(6)=30 coprime. Closing needs the temporal C₃ operator (not a 2I element) defined explicitly; count 3 still rests on A3.
+Structural; well-posed; located as temporal
+G3
+The imaginary-sector vector-3 representation rests on a single machine-verified construction.
+Verification robustness
+G4
+D9 sign-forcing assumes A1–A5 exhaust the orientation-carrying primitives.
+Foundational; a stated bet
+G5
+A2c apply≼agree exclusion is type-theoretic (projector cannot precede its argument), not numerical.
+Level-of-description
+G6
+P9 site-density uniformity (source: 0) not reproduced from scratch (0.41); needs arbiter-referenced coherent ring-phase. Does not affect dim 5, character, conservation, or rank(T)=475.
+Phase-convention refinement
+IX.2 Open Items
+O1 close G1 (exact spin-connection, exact κ, decisive VII.3 coupling test). O2 decompose γ into grading + circulation; test whether grading resolves the 3 block. O3 second route to the vector-3 representation. O4 formalize entropy–time–density as one gradient field. O5 the mass boundary (0.3% residual, 1/π relation) — off-limits to observer-layer inference. O6 (NEW) the 11-as-first-prime-beyond-{2,3,5}: what structure it opens. O7 (NEW) arbiter-referenced ring-phase → site-uniform chirality current (close G6).
+IX.3 Retraction Ledger (not to be re-litigated)
+Koide via mass-parametrization (mass contamination); π/5−ε mixing angle (mixes π with flat-referenced ε); KO-dimension via single-ℍ-fiber L_i/right-mult (wrong H); deck as golden-ladder parity (φⁿ rational only at n=0); Galois automorphism as self-similar ascent (a dilation is not an order-2 automorphism); the identity leak-cascade (categorically dead, VII.3); the native label “Koide” (the native result is a single-space amplitude quadrature; “Koide” is only its mass-space image and imports the transposition A1 forbids).
+
+End of milestone slate. Parts I–VII are demon-free; Part VIII is quarantined mass-facing and bracketed throughout. No value in this document was normalized or transformed.
+
+<!-- part: word/endnotes.xml -->
+
+<!-- part: word/fontTable.xml -->
+
+<!-- part: word/footnotes.xml -->
+
+<!-- part: word/numbering.xml -->
+
+<!-- part: word/settings.xml -->
+
+<!-- part: word/styles.xml -->

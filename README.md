@@ -39,6 +39,16 @@ deletion.** When two versions of a document disagree, that disagreement is evide
 thinking moved, and it is the thing this repo is for. "Which one is right" is answered by the
 Proof Ladder, not by picking a file.
 
+⚑ **All three missing files are now recovered and tracked**, from both external archives, under
+`history/`. The live `Corpus To Be Consolidated/` is still the incomplete 8-file set — it has been
+left exactly as it was found rather than quietly topped up, because *which* set is current is the
+author's call and not a thing to decide by file copy. Compare before consolidating:
+
+```bash
+diff -r "_sidecars/Corpus To Be Consolidated" \
+        "_sidecars/history/Rosetta-17JUL-Archive/Corpus To Be Consolidated"
+```
+
 ---
 
 ## Layout
@@ -49,6 +59,7 @@ Proof Ladder, not by picking a file.
 | `CurrentNewTheoryV_9(RealMass)/` | most recent numbered theory set |
 | `The Seven Books/` | the structured exposition. `1 - The Math and Geometry/First Pass/` is the geometry book: `1 - Binary_Icosahedral_Group_2I`, `2 - Twelve_Decagons_Hopf_Fibration_2I`, `3 - Five_24Cells_Binary_Tetrahedral`, `4 - Six_Hundred_Tetrahedra`, `5 - Holonomy_Poincare_Sphere`, `6 - Icosians_E8_Lattice`, `12 - The_One_Bit`, `The_Handedness_Theorems` |
 | `The Seven Books/The Work/Old Data For Reference/` | **the lineage.** Every superseded version set, kept on purpose |
+| `history/Rosetta-17JUL-Archive/` · `history/rosetta-2026-08-04/` | the two external snapshots, brought in. **The only copies of `2 - FieldEquations`, `5 - ProofLadder`, `6 - ReproductionReference`.** Their `Corpus To Be Consolidated/` sets are byte-identical to each other and more complete than the live one |
 | `Compute Model/` | geometry→computer: Architecture, Compiler, Coherence, Topological ISA, 600 Cell Code, String Mathematics |
 | `Communications Model/` | transpositional modulation work |
 | `PROVENANCE/` | RFC 3161 timestamp tokens, manifests, and verification README |

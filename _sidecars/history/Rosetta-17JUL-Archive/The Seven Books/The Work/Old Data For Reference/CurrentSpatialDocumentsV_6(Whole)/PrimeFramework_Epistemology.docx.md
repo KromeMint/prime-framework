@@ -1,0 +1,89 @@
+<!-- DERIVED SIDECAR. Not authoritative; the .docx is.
+     source: history/Rosetta-17JUL-Archive/The Seven Books/The Work/Old Data For Reference/CurrentSpatialDocumentsV_6(Whole)/PrimeFramework_Epistemology.docx
+     route:  zip
+     regenerate: python3 tools/extract_sidecars.py -->
+
+<!-- part: word/comments.xml -->
+
+<!-- part: word/document.xml -->
+THE PRIME FRAMEWORK
+Epistemology — Warrant, Demarcation, Discipline
+How the framework knows what it claims: the grade of warrant behind each result, the demarcation rule that admits or excludes a claim, and the discipline by which a claim gains or loses standing. No quantity is founded on mass–energy equivalence.
+1. What this document is
+The Milestone catalogues what is claimed; this document states how each claim is warranted. Every result carries exactly one of three warrants, and they are never interchanged. A consistency match is evidence, not a theorem; a theorem is not contingent on measurement. Confusing the grades is the primary failure mode this discipline exists to prevent.
+2. The three warrants (native epistemic spine)
+The framework&apos;s grades are not imposed; they are forced by the structure of its inference. A result is derived from the axioms and carrier alone, or from those plus one modelling input, or from a native form coinciding with a measured ratio. There is no fourth kind of inference in the corpus.
+Warrant
+Inference
+Standard of proof
+Defeater
+THEOREM
+deductive (axioms + carrier)
+exact symbolic identity or finite/exhaustive verification over 2I
+a counter-derivation, or an error in the finite check
+CONDITIONAL
+deductive given one premise: arccos(1/3)
+deductive, with the premise flagged at every use
+showing the premise is neither forced nor admissible
+CONSISTENCY
+abductive (native form ↔ measured ratio)
+numerical agreement within a stated band; coefficient by inversion-then-match
+a better native form, a widened band, or failure of universality across sectors
+3. Demarcation rule (what may enter)
+Admissibility. A quantity is admissible as native only if its mathematics — not its name — is a rank, kernel dimension, multiplicity, group order, character value, holonomy angle, entropy, or element of ℚ(√5,√6). A quantity is inadmissible if it originates in, is calibrated against, or is validated by E=mc², a stress–energy–sourced metric, an eigenvalue promoted to a mass, or an imported Hilbert–space construct.
+The test is structural, not nominal. A term is audited at the level of its construction. Re(āb) is admissible though it mirrors a Hilbert inner product, because it is derived cold from the carrier as the unique left–invariant form; the resemblance is a coincidence the name records, not an injection. Conversely, a quantity named neutrally is inadmissible if its only definition routes through a mass. When contamination is found, a native ℚ(√5,√6) route is constructed even at higher cost, or the quantity is quarantined.
+4. The single conditional premise
+Exactly one non–axiom premise is used anywhere in the THEOREM/CONDITIONAL layers: arccos(1/3), the regular–tetrahedral dihedral, i.e. the choice to realise 2I as a piecewise–flat (Regge) tiling of S³. It is native given that the cells are flat regular simplices (forced by the single golden overlap φ/2) and d=3=dim(S³). Whether the flat–cell discretisation is itself forced by 2I is the one open conditional. Every mass–facing object (√6, prime 11, κ, the Regge–Einstein equation) is downstream of this premise and inherits its conditional status; none is an independent foreign object. In particular 11=|T₅(√(2/3))|·27 is a Chebyshev resultant of native ℤ₅×ℤ₃ data, not an injection.
+5. Warrant of the load–bearing claims
+Claim
+Warrant
+Basis of warrant
+Carrier 2I / observer ℍ
+THEOREM
+Frobenius uniqueness + finite closure
+Tick = bistochastic random–unitary
+THEOREM
+Kraus form; ΣK†K=ΣKK†=I verified exactly
+Arrow = strict Lyapunov + non–invertible
+THEOREM
+data–processing (S↓ strict); det=0; gap φ/2
+Generation count 3
+THEOREM
+3¹∥120 (divisibility); T₃ idempotent rank 40
+Dirac holonomy = 2π/5 = ε_global
+THEOREM
+triangle holonomy order 5, Re=cos36°, verified
+Two curvatures non–unifying
+THEOREM
+⟨g₅,g₃⟩=2I ⇒ sectors never commute
+√6, prime 11 native
+THEOREM
+half–angle; Chebyshev resultant (symbolic)
+Koide Q=1/3+A²/6
+THEOREM
+CAS identity, δ–independent
+arccos(1/3), κ, Regge–Einstein
+CONDITIONAL
+deductive given the flat–cell premise
+fermion phases, sin²θ_W
+CONSISTENCY
+native form vs measured ratio; not derived
+6. Retraction discipline (how warrant is lost)
+A claim loses standing the moment its stated warrant fails, and the loss is recorded, not quietly amended. A THEOREM falls to a counter–derivation or a verification error. A CONDITIONAL falls if its premise is shown inadmissible. A CONSISTENCY result falls to a better native form, a widened band, or failure of universality — the recurring trap: a coefficient that matches one sector but not the others. Every retraction is kept in the Milestone ledger so a superseded reading cannot silently return.
+Standing retractions. The arrow as “no fixed point” (the tick has a unique attractor; the arrow is strict dissipativity). Prime 11 as “foreign” (it is a native Chebyshev resultant). The “√6 wall” (√6 is the native half–angle). Up–quark A=√3/Q=5/6 (superseded by the dual–Z amplitude). The 1/√2 isospin split (scale–mismatch artifact). Each failed its own warrant — respectively a fixed–point misstatement, a type–confusion (resultant vs representation datum), and universality/scheme failures.
+7. What would falsify the framework
+The framework is not unfalsifiable. A THEOREM is defeated by exhibiting an admissible native object that contradicts it, or an error in a finite verification. The CONDITIONAL layer collapses if arccos(1/3) is shown to be neither forced nor admissibly native. The CONSISTENCY layer is defeated wholesale if the native forms fail to survive a universality test across all sectors, or if a widened (cosmologically honest) band dissolves the agreements. The demarcation itself would be refuted by exhibiting a genuinely mass–energy–founded quantity that no native route can replace — which would show the deeper mechanism the framework posits does not exist.
+
+End of epistemology. Warrants are not interchangeable; the sole non–axiom premise is arccos(1/3); contamination is tested structurally and routed around or quarantined. No value was normalised or transformed.
+
+<!-- part: word/endnotes.xml -->
+
+<!-- part: word/fontTable.xml -->
+
+<!-- part: word/footnotes.xml -->
+
+<!-- part: word/numbering.xml -->
+
+<!-- part: word/settings.xml -->
+
+<!-- part: word/styles.xml -->
