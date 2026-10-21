@@ -7,7 +7,41 @@ this work and could not have colluded with it.
 **What it does not prove:** authorship, originality, or correctness. It proves *existence at
 a time* — the one thing a later claimant cannot manufacture.
 
-## Five stamps. Cite the last one; keep them all.
+## Eight stamps. Cite the last three; keep them all.
+
+### 21 OCT 2026 — `23:58:25–26 UTC` — re-stamp after a five-week gap, by `stamp.sh`
+
+Three manifests, each to **both** authorities, each signer **confirmed by policy OID**, each with
+a firing negative control. Taken by `PROVENANCE/stamp.sh`, which is in the repo — this is the
+first stamp that is itself reproducible rather than a hand procedure.
+
+| scope | kind | files | root |
+|---|---|---|---|
+| `icosian-lattice-computer` @ `7444825` tree `50c22031` | **repo-scoped** | 631 tracked | `33be5b4254dfb848c56e9952d50539bf2ffffe6b3acd2d29815caac0caa9443c` |
+| `prime-framework` @ `5eb92cb` tree `f60b4565` | **repo-scoped** | 1,201 tracked | `7aa5a24ec25509db72bfa5ebd057535807d2ca5ac70390ba9f80c4615dcb0512` |
+| `Desktop/{KV260-scan15, coresident_sim, coresident_audit}` | disk-scoped | 823 | `016c0e6a9eea112af08ab5bb172b6002025bd9d7b03ba5f1ac6550c542eb86ec` |
+
+**What this closes.** The previous stamp was 13 SEP; 1,305 files were newer than it, including the
+whole quantum-arena / Born / magnitude body, the SHA-analysis set, all 27 compiler proofs (among
+them `nested_carrier_test.py`, the authority for the 11,160-cell result), and every `IAM_*`
+document. It also covers the physics corpus for the first time — 1,201 tracked files including the
+full version lineage.
+
+⚠ **The third row is the weaker form and is labelled so.** `Desktop/` is in no repo, so that
+manifest is only checkable by someone holding this disk. The two repo-scoped rows can be
+regenerated from a clone by a stranger.
+
+⛔ **Read `stamp.sh`'s header before trusting any future run.** Its first version had four defects,
+all found by running it: it dirtied the worktree it was about to stamp; a shadowed loop variable
+wrote the DigiCert response under the FreeTSA filename, which then presented as a verification
+failure and nearly got diagnosed as a FreeTSA certificate rotation that had never happened;
+`local a=1 b=$a` aborts under `set -u`; and nothing checked which authority had actually answered.
+The signer is now asserted from the policy OID — **FreeTSA `tsa_policy1` (~4,645 B), DigiCert
+`2.16.840.1.114412.*` (~6,007 B)**. A stamp that cannot name its own signer is not a receipt.
+
+---
+
+## The first five stamps. Keep them all.
 
     04:39:35 UTC  74302ce  work existed. NOT independently reproducible.
     20:07:55 UTC  1a2f5d2  `make reproduce` passes from a clean checkout.
