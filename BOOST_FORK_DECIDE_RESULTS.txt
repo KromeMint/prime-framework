@@ -1,0 +1,89 @@
+============================================================================
+GROUND TRUTH
+============================================================================
+  carrier: /home/huckleberry/Desktop/coresident_sim/machine_init.hex
+  tick order = 30   C^15 == antipode on 120/120
+  => the carrier DISTINGUISHES -I from +I (order 30, not 15).
+     That is the definition of a FAITHFUL rep of the double cover 2I.
+     A vectorial carrier would have order 15. **w=1 by construction.**
+
+============================================================================
+Q1. IS GALOIS THE SAME OPERATION AS GROUP INVERSION? (the cross-map)
+============================================================================
+  sigma images landing back in the carrier: 24/120
+  sigma-stable set == the phi-free Hurwitz units (24): True
+  ⇒ **SIGMA IS NOT AN AUTOMORPHISM OF THE CARRIER.** It maps 2I onto its
+     MIRROR copy, fixing only the 24 Hurwitz units (the intersection).
+     Mechanism: sigma(phi) = -1/phi and sigma(1/phi) = -phi, so the
+     (0, +-1/phi, +-1, +-phi)/2 family has its phi and 1/phi SLOTS
+     exchanged -- a transposition -- which is an ODD coordinate
+     permutation, i.e. the other chirality.
+  sigma + coordinate permutation is ONTO the carrier for: 12/12 ODD perms, 0/12 EVEN perms
+  ⇒ **GALOIS IS REALIZABLE ON THE CARRIER ONLY AS sigma + A CHIRALITY
+     FLIP.** It is not a within-arm operation; it is the map BETWEEN
+     the two chiral arms the machine already builds.
+
+  group inversion (q -> q-bar) lands in the carrier: 120/120
+  ⇒ **GROUP INVERSION PRESERVES THE CARRIER; GALOIS DOES NOT.**
+     These are DIFFERENT operations, and that is the cross-map answer.
+
+  (sigma as a partial map: 24 defined, 96 undefined)
+  — the remaining comparisons below are run on the 24-node stable part
+    only, and are reported as such.
+
+  on the 24 sigma-stable nodes:
+    sigma == group inversion there?  2/24 agree
+    sigma is the IDENTITY there?     True
+    ⇒ on the Hurwitz units sigma does nothing (they are phi-free), so
+       the stable part carries NO information about the sign question.
+       **The cross-map cannot be rescued on the fixed set.**
+
+============================================================================
+Q2. HOW DOES SIGMA ACT ON THE SPINORIAL vs VECTORIAL ISOTYPIC PARTS?
+============================================================================
+  isotypic multiplicities: [1, 4, 4, 9, 9, 16, 16, 25, 36]  = squares of irrep dims
+  ⛔⛔ I FIRST CLASSIFIED BY DIMENSION PARITY (even = spinorial) AND THAT
+     IS WRONG: **A5 has a 4-DIMENSIONAL irrep**, so one of the two dim-4
+     parts is VECTORIAL. The control below caught it.
+     2I/{+-1} = A5 has dims 1,3,3,4,5 -> w=0 (mult 1,9,9,16,25 = 60)
+     the faithful remainder      2,2,4,6 -> w=1 (mult 4,4,16,36 = 60)
+  ⇒ CLASSIFY BY THE MEASURED CENTRAL CHARACTER, NOT BY PARITY.
+
+  chirality-corrected Galois sigma' = sigma then coord perm (0, 1, 3, 2)
+  sigma' is a permutation of the carrier: True
+  order of sigma': 2
+
+   part  mult  dim  antipode   w       class   sigma' preserves?
+  ----------------------------------------------------------------
+      0     1    1     1.000   0      VECTOR                True
+      1     4    2    -1.000   1      SPINOR               False
+      2     9    3     1.000   0      VECTOR               False
+      3    16    4     1.000   0      VECTOR                True
+      4    25    5     1.000   0      VECTOR                True
+      5     4    2    -1.000   1      SPINOR               False
+      6    36    6    -1.000   1      SPINOR                True
+      7    16    4    -1.000   1      SPINOR                True
+      8     9    3     1.000   0      VECTOR               False
+
+  ⛑ CONTROL: the regular rep of a central Z/2 extension must split
+     EXACTLY 60/60 between w=0 and w=1.  measured: 60/60
+     control passes.
+
+  ⇒ sigma' preserves EVERY isotypic part: False
+     If it does, the chirality-corrected Galois map acts WITHIN each
+     isotypic block, so it can carry a sign there. If it does not, it
+     MIXES blocks and 'the Galois sign' is not even well defined per-rep.
+
+============================================================================
+WHAT THIS DECIDES, AND WHAT IT DOES NOT
+============================================================================
+  Q1 answer is printed above and is the load-bearing one: if sigma is
+  NOT group inversion, then 'Galois conjugate' and 'inverse plate' are
+  DIFFERENT operations, the backprop doc's four-way identity is looser
+  than written, and the fork is a REAL fork that cannot be closed by
+  appealing to that identity.
+  Q2 gives the carrier's w per isotypic part, measured, with a control.
+  ⛔ NEITHER of these yet tells you which channel the BOOST uses. That
+     still needs R22/R25/R28 to say which rep the boost generator lives
+     in. What is now settled is the CROSS-MAP, which is what I flagged
+     as unverified. Do not report the fork as closed.
